@@ -218,7 +218,7 @@ def paper_geo_head(paper):
         "arxiv_id": paper["arxiv"].rsplit("/", 1)[-1] if paper["arxiv"] else None,
         "keywords": paper["terms"],
         "tldr": paper["summary"],
-        "abstract": paper.get("abstract", ""),
+        "abstract": paper.get("abstract", "") if paper.get("abstract_version") != "preprint" else "",
     }
     with tempfile.TemporaryDirectory() as temp:
         config_file = Path(temp) / "paper.json"
@@ -240,7 +240,7 @@ def paper_geo_head(paper):
         "description": paper["summary"],
         "inLanguage": "en",
     })
-    if not paper.get("abstract"):
+    if not config["abstract"]:
         schema.pop("abstract", None)
     for author in schema["author"]:
         if author["name"] == NAME:
@@ -267,6 +267,33 @@ def paper_geo_head(paper):
     return f"{before_schema}{details}\n{marker}\n{structured}\n</script>"
 
 
+def render_abstract(paper, terms):
+    text = paper.get("abstract")
+    if not text:
+        doi = "https://doi.org/" + paper["doi"]
+        return ('<section aria-labelledby="abstract"><h2 id="abstract">Abstract</h2>'
+                f'<p>{a(doi, "Read the abstract at the journal")}</p></section>')
+    source = paper.get("abstract_source") or "https://doi.org/" + paper["doi"]
+    if paper.get("abstract_version") == "preprint":
+        notice = a(source, "Abstract from the arXiv preprint")
+    elif paper.get("hosted_pdf"):
+        notice = f'{a(source, "Published abstract")} and PDF released under {a(paper["license"], "CC BY 4.0")}.'
+    elif paper.get("abstract_license"):
+        notice = f'{a(source, "Published abstract")} released under {a(paper["abstract_license"], "CC BY-NC 4.0")}.'
+    else:
+        notice = a(source, "Published abstract")
+    markup = escape(text)
+    if paper["slug"] == "fluorescence-apple-boiling":
+        markup = markup.replace("𝜒2", "χ<sup>2</sup>").replace("𝑅2", "R<sup>2</sup>").replace("B2", "B<sub>2</sub>")
+    elif paper["slug"] == "hubbard-tetrahedral-branches":
+        markup = markup.replace("H_L", "<i>H</i><sub><i>L</i></sub>")
+    elif paper["slug"] == "open-xy-nonsemisimple-boundary":
+        markup = markup.replace("u^2", "<i>u</i><sup>2</sup>")
+    return (f'<section aria-labelledby="abstract"><h2 id="abstract">Abstract</h2>'
+            f'<p>{markup}</p><p class="paper-meta">{notice}</p>'
+            f'<ul class="topics" aria-label="Topics">{terms}</ul></section>')
+
+
 def paper_page(paper):
     doi_url = "https://doi.org/" + paper["doi"]
     links = [a(doi_url, "Publisher (DOI)")]
@@ -284,12 +311,7 @@ def paper_page(paper):
     findings = "".join(f"<li>{escape(finding)}</li>" for finding in paper.get("findings", []))
     findings_section = (f'<section aria-labelledby="findings"><h2 id="findings">Key findings</h2>'
                         f'<ul>{findings}</ul></section>') if findings else ""
-    abstract_section = ""
-    if paper.get("abstract"):
-        notice = (f'Published abstract and PDF released under {a(paper["license"], "CC BY 4.0")}. '
-                  f'{a(paper["license_source"], "SCOAP³ record")}.')
-        abstract_section = (f'<section aria-labelledby="abstract"><h2 id="abstract">Abstract</h2>'
-                            f'<p>{escape(paper["abstract"])}</p><p class="paper-meta">{notice}</p></section>')
+    abstract_section = render_abstract(paper, terms)
     content = f"""<article>
   <p class="back">{a("./index.html#publications", "← All publications")}</p>
   <h1>{escape(paper["title"])}</h1>
@@ -298,12 +320,8 @@ def paper_page(paper):
     <p>{bibliographic_line(paper)}</p>
   </div>
   <div class="inline-links">{"".join(links)}</div>
-  <section aria-labelledby="summary"><h2 id="summary">TL;DR</h2>
-    <p>{escape(paper["summary"])}</p>
-    <ul class="topics" aria-label="Topics">{terms}</ul>
-  </section>
-  {findings_section}
   {abstract_section}
+  {findings_section}
   <section aria-labelledby="citation"><h2 id="citation">BibTeX</h2>
     <pre><code>{escape(bibtex(paper))}</code></pre>
     <div class="inline-links">{source_links}</div>

@@ -57,6 +57,7 @@
     }
   ],
   "datePublished": "2025-11-01",
+  "abstract": "Underwater explosion modeling faces a critical challenge of simultaneously resolving shock waves and gas–liquid interfaces, as traditional methods struggle to balance accuracy and computational efficiency. To address this, we develop a physics-informed neural network framework featuring a dual-network architecture, that one network learns flow-field variables (pressure, density, velocity) from simulation data, while another network tracks the gas–liquid interface despite lacking direct numerical solutions. Crucially, we introduce an interval-constraint training strategy that penalizes interface deviations beyond grid spacing limits, paired with a physics-preserving linear mapping of one-dimensional (1D) spherical Euler equations to ensure consistency. Our results show that this approach accurately reconstructs spatiotemporal fields from coarse-grid data, achieving superior computational efficiency over conventional computational fluid dynamics—enabling rapid, mesh-free blast-load analysis for near/far-field scenarios and extensibility to higher-dimensional problems.",
   "keywords": "gas–liquid interface, compressible multiphase flow, physics-informed neural networks, interface reconstruction",
   "sameAs": [
     "https://arxiv.org/abs/2508.07633",
@@ -99,12 +100,8 @@
     <p><cite>Physics of Fluids</cite> 37(11), 116126 (2025)</p>
   </div>
   <div class="inline-links"><a href="https://doi.org/10.1063/5.0294253">Publisher (DOI)</a><a href="https://arxiv.org/abs/2508.07633">arXiv preprint</a></div>
-  <section aria-labelledby="summary"><h2 id="summary">TL;DR</h2>
-    <p>The paper studies reconstruction of moving gas–liquid interfaces in a compressible-flow benchmark with sparse numerical reference data. Its physics-informed model treats the interface as a distinct prediction target.</p>
-    <ul class="topics" aria-label="Topics"><li>gas–liquid interface</li><li>compressible multiphase flow</li><li>physics-informed neural networks</li><li>interface reconstruction</li></ul>
-  </section>
+  <section aria-labelledby="abstract"><h2 id="abstract">Abstract</h2><p>Underwater explosion modeling faces a critical challenge of simultaneously resolving shock waves and gas–liquid interfaces, as traditional methods struggle to balance accuracy and computational efficiency. To address this, we develop a physics-informed neural network framework featuring a dual-network architecture, that one network learns flow-field variables (pressure, density, velocity) from simulation data, while another network tracks the gas–liquid interface despite lacking direct numerical solutions. Crucially, we introduce an interval-constraint training strategy that penalizes interface deviations beyond grid spacing limits, paired with a physics-preserving linear mapping of one-dimensional (1D) spherical Euler equations to ensure consistency. Our results show that this approach accurately reconstructs spatiotemporal fields from coarse-grid data, achieving superior computational efficiency over conventional computational fluid dynamics—enabling rapid, mesh-free blast-load analysis for near/far-field scenarios and extensibility to higher-dimensional problems.</p><p class="paper-meta"><a href="https://doi.org/10.1063/5.0294253">Published abstract</a></p><ul class="topics" aria-label="Topics"><li>gas–liquid interface</li><li>compressible multiphase flow</li><li>physics-informed neural networks</li><li>interface reconstruction</li></ul></section>
   <section aria-labelledby="findings"><h2 id="findings">Key findings</h2><ul><li>The study evaluates the ability to recover interface motion separately from the surrounding flow fields.</li><li>The reported reconstruction results apply to the simulated benchmark described in the publication.</li></ul></section>
-  
   <section aria-labelledby="citation"><h2 id="citation">BibTeX</h2>
     <pre><code>@article{tao2025-gas-liquid-interface-modeling,
   author = {Xing, Fulin and Li, Junjie and Tao, Ze and Liu, Fujun and Tan, Yong},

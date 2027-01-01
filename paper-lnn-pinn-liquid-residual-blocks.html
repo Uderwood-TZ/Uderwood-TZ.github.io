@@ -46,6 +46,7 @@
     }
   ],
   "datePublished": "2026-09",
+  "abstract": "Physics-informed neural networks (PINNs) integrate physical priors with deep learning, but often struggle with predictive accuracy on complex problems. To address this, we propose Liquid Neural Network-based PINN (LNN-PINN), a unified physics-only framework that enhances PINNs through a liquid residual gating architecture. This non-invasive upgrade modifies the hidden-state propagation law while preserving the original physics-based loss, collocation protocol, optimizer, training horizon, and shared MLP backbone. The additional trainable variables enter only through the liquid residual blocks, which define the proposed architecture rather than enlarging the common feedforward backbone. Across diverse benchmark problems, LNN-PINN reduces the overall reconstruction errors under this shared-backbone and protocol-matched comparison setting, with benchmark-dependent and field-dependent gains in the strongly coupled cases. Consequently, LNN-PINN provides a practical architecture-level refinement for improving the accuracy of physics-informed learning in challenging scientific and engineering applications.",
   "keywords": "physics-informed neural networks, liquid residual gating, neural PDE solvers, physics-only training, LNN-PINN",
   "sameAs": [
     "https://arxiv.org/abs/2508.08935",
@@ -88,12 +89,8 @@
     <p><cite>Computer Physics Communications</cite> 326, 110237 (2026)</p>
   </div>
   <div class="inline-links"><a href="https://doi.org/10.1016/j.cpc.2026.110237">Publisher (DOI)</a><a href="https://arxiv.org/abs/2508.08935">arXiv preprint</a><a href="https://github.com/Uderwood-TZ/LNN-PINN-A-Unified-Physics-Only-Training-Framework-with-Liquid-Residual-Blocks">Code</a></div>
-  <section aria-labelledby="summary"><h2 id="summary">TL;DR</h2>
-    <p>LNN-PINN adds liquid residual gates to the hidden layers of a physics-informed neural network. The benchmark comparisons keep sampling, loss composition and training settings fixed to isolate the architectural change.</p>
-    <ul class="topics" aria-label="Topics"><li>physics-informed neural networks</li><li>liquid residual gating</li><li>neural PDE solvers</li><li>physics-only training</li><li>LNN-PINN</li></ul>
-  </section>
+  <section aria-labelledby="abstract"><h2 id="abstract">Abstract</h2><p>Physics-informed neural networks (PINNs) integrate physical priors with deep learning, but often struggle with predictive accuracy on complex problems. To address this, we propose Liquid Neural Network-based PINN (LNN-PINN), a unified physics-only framework that enhances PINNs through a liquid residual gating architecture. This non-invasive upgrade modifies the hidden-state propagation law while preserving the original physics-based loss, collocation protocol, optimizer, training horizon, and shared MLP backbone. The additional trainable variables enter only through the liquid residual blocks, which define the proposed architecture rather than enlarging the common feedforward backbone. Across diverse benchmark problems, LNN-PINN reduces the overall reconstruction errors under this shared-backbone and protocol-matched comparison setting, with benchmark-dependent and field-dependent gains in the strongly coupled cases. Consequently, LNN-PINN provides a practical architecture-level refinement for improving the accuracy of physics-informed learning in challenging scientific and engineering applications.</p><p class="paper-meta"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0010465526002195">Published abstract</a></p><ul class="topics" aria-label="Topics"><li>physics-informed neural networks</li><li>liquid residual gating</li><li>neural PDE solvers</li><li>physics-only training</li><li>LNN-PINN</li></ul></section>
   <section aria-labelledby="findings"><h2 id="findings">Key findings</h2><ul><li>The gate modifies the hidden-layer mapping while retaining the physics constraints and the optimization pipeline.</li><li>The linked preprint reports lower root mean square error and mean absolute error in four matched benchmark comparisons.</li></ul></section>
-  
   <section aria-labelledby="citation"><h2 id="citation">BibTeX</h2>
     <pre><code>@article{tao2026-lnn-pinn-liquid-residual-blocks,
   author = {Tao, Ze and Wang, Hanxuan and Liu, Fujun},

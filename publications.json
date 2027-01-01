@@ -31,7 +31,10 @@
     "findings": [
       "A hop that preserves double occupancy obstructs first-order continuation of the proposed antisymmetric bilocal spin vector.",
       "For a finite nonforward two-particle dressing kernel, resonant scattering restricts smooth occupation weights to a constant plus a multiple of the band energy. Pseudospin symmetry leaves the band-energy weight as the independent scalar leading term in this class."
-    ]
+    ],
+    "abstract": "Momentum and site occupations constrain lattice dynamics in the free-electron and atomic limits, raising the question of which combinations survive when hopping and interactions act together. In the square-lattice Hubbard model, we test candidate charges through their site support at strong coupling and their scattering matrix elements at weak coupling. Among three-site spin and pseudospin scalars, 46 independent operators preserve the number of doubly occupied sites, including 27 with exact support on all three sites. A hop that preserves this number rules out a first-order continuation of the proposed antisymmetric bilocal spin vector. For a finite nonforward two-particle dressing kernel, resonant scattering restricts smooth occupation weights to a constant plus a multiple of the band energy. Pseudospin symmetry selects the band-energy weight as the only independent scalar leading term, and the Hubbard Hamiltonian gives an exact continuation.",
+    "abstract_version": "published",
+    "abstract_source": "https://www.sciencedirect.com/science/article/pii/S0375960126011734"
   },
   {
     "slug": "hubbard-tetrahedral-branches",
@@ -68,7 +71,9 @@
     "hosted_pdf": "paper-hubbard-tetrahedral-branches.pdf",
     "abstract": "The two-dimensional Hubbard model describes interacting lattice fermions, but constructing commuting physical transfers with nontrivial higher charges remains an open problem. We construct a signed nontranslation carrier in the even-Majorana branch representation of the standard two-dimensional Hubbard model. We determine hopping and connected bilayer cocycles whose marginals reproduce the kinetic and onsite-interaction coefficients. We prove that an anchored finite-memory seed has the first logarithmic derivative H_L/ t. We identify a descent obstruction for the hopping-weighted carrier between the two fixed orientation quotients at generic values of the spectral parameter. We also prove that the seed fails commutativity at L=4 and U/t=4. Constructing a commuting physical transfer family with this first derivative remains open.",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "license_source": "https://repo.scoap3.org/records/114181"
+    "license_source": "https://repo.scoap3.org/records/114181",
+    "abstract_version": "published",
+    "abstract_source": "https://repo.scoap3.org/records/114181"
   },
   {
     "slug": "uncertainty-pinn-strong-shocks",
@@ -106,7 +111,10 @@
     "findings": [
       "A gradient-based spatial mask and learnable variance weights adjust the balance of the PDE residual and initial-condition losses.",
       "The linked preprint evaluates shock resolution on the Sod shock tube, the Shu–Osher problem, and a two-dimensional Riemann problem."
-    ]
+    ],
+    "abstract": "Physics-Informed Neural Networks (PINNs) often struggle with shock-dominated hyperbolic conservation laws because localized steep gradients can destabilize optimization. In this work, we study a Spatio-Temporal Uncertainty-Modulated PINN (UM-PINN) that couples gradient-based spatial residual modulation with homoscedastic-uncertainty-inspired task weighting. The learned task parameters serve only as optimization weights rather than calibrated predictive uncertainty. The method is evaluated on the 1D Sod shock tube, the 1D Shu–Osher problem, and a 2D Riemann problem. Numerical results show improved training stability and shock-resolution accuracy relative to standard PINN, LRA, and GradNorm baselines. In a problem-matched, equal-epoch Sod comparison, UM-PINN also achieves lower errors than PINNs-WE. Additional ablation, conservation, and computational analyses further support the effectiveness of the coupled local–global modulation strategy. Overall, UM-PINN provides an effective framework for PINN-based simulation of shock-dominated hyperbolic systems.",
+    "abstract_version": "published",
+    "abstract_source": "https://www.sciencedirect.com/science/article/abs/pii/S0955799726003413"
   },
   {
     "slug": "pics-coupled-pdes",
@@ -147,7 +155,10 @@
     "findings": [
       "A gated admissible representation and restricted jet prolongation incorporate constraints on the fields and derivatives into the trial space.",
       "The linked preprint uses three two-dimensional coupled benchmarks to compare cross-field recovery with baseline solvers."
-    ]
+    ],
+    "abstract": "Coupled partial differential equations underpin a wide range of multiphysics systems, yet existing neural PDE solvers still struggle to resolve localized high-risk regions and often fail to preserve structural admissibility across coupled fields. To address these limitations, we propose the Partition-of-unity Information-geometric Certified Solver (PICS), a closed-loop framework that strictly enforces structural admissibility at the level of representation rather than relying on an additional soft penalty. By constructing a gate-structured admissible model class coupled with a restricted jet prolongation, PICS ensures that geometry-sensitive approximations and closure-essential differential coordinates enter the solver as a strongly enforced, structure-preserving ansatz. Furthermore, the framework integrates entropic tail-risk control and a posteriori certificate-driven empirical measure transport, dynamically reallocating training efforts toward uncertified, error-prone transition zones. Evaluated against standard baseline methods across three two-dimensional coupled benchmarks, PICS achieves more consistently accurate and balanced cross-field recovery under the implemented training protocols, thereby providing a rigorous route toward highly reliable multiphysics simulation.",
+    "abstract_version": "published",
+    "abstract_source": "https://www.sciencedirect.com/science/article/pii/S0898122126004177"
   },
   {
     "slug": "open-xy-nonsemisimple-boundary",
@@ -188,7 +199,9 @@
     "hosted_pdf": "paper-open-xy-nonsemisimple-boundary.pdf",
     "abstract": "We solve the radical-square reflection residual of the symmetric elliptic free-fermion eight-vertex model in a minimal four-dimensional local coefficient algebra. Two parity-odd tangent channels generate an ordered product in the square of the radical, and the reflection equation fixes its parity-even completion within the trace-fixed sector whose radical-square term starts at order u^2. The resulting regular boundary object enters a double-row transfer construction. Its scalar quotient yields the open anisotropic XY Hamiltonian with diagonal boundary fields, while the full transfer object retains the non-semisimple boundary channels. Finite-chain audits through N=12 accompany the analytic construction.",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "license_source": "https://repo.scoap3.org/records/110956"
+    "license_source": "https://repo.scoap3.org/records/110956",
+    "abstract_version": "published",
+    "abstract_source": "https://repo.scoap3.org/records/110956"
   },
   {
     "slug": "fermionic-eight-vertex-lax-pair",
@@ -226,7 +239,9 @@
     "hosted_pdf": "paper-fermionic-eight-vertex-lax-pair.pdf",
     "abstract": "We construct the general four-sector minimal two-spin extension of the fermionic elliptic eight-vertex operator and determine its admissible regular branch through exact residual projection. On an explicit nondegenerate meromorphic projection chart, we show that Yang–Baxter consistency eliminates all decorated coefficients on the branch connected to the ordinary sector and selects the factorized ordinary eight-vertex solution. We then identify the two commuting anisotropic transverse-field XY Hamiltonians and the corresponding factorized lattice Lax pair associated with the selected branch.",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "license_source": "https://repo.scoap3.org/records/110484"
+    "license_source": "https://repo.scoap3.org/records/110484",
+    "abstract_version": "published",
+    "abstract_source": "https://repo.scoap3.org/records/110484"
   },
   {
     "slug": "lnn-pinn-liquid-residual-blocks",
@@ -265,7 +280,10 @@
     "findings": [
       "The gate modifies the hidden-layer mapping while retaining the physics constraints and the optimization pipeline.",
       "The linked preprint reports lower root mean square error and mean absolute error in four matched benchmark comparisons."
-    ]
+    ],
+    "abstract": "Physics-informed neural networks (PINNs) integrate physical priors with deep learning, but often struggle with predictive accuracy on complex problems. To address this, we propose Liquid Neural Network-based PINN (LNN-PINN), a unified physics-only framework that enhances PINNs through a liquid residual gating architecture. This non-invasive upgrade modifies the hidden-state propagation law while preserving the original physics-based loss, collocation protocol, optimizer, training horizon, and shared MLP backbone. The additional trainable variables enter only through the liquid residual blocks, which define the proposed architecture rather than enlarging the common feedforward backbone. Across diverse benchmark problems, LNN-PINN reduces the overall reconstruction errors under this shared-backbone and protocol-matched comparison setting, with benchmark-dependent and field-dependent gains in the strongly coupled cases. Consequently, LNN-PINN provides a practical architecture-level refinement for improving the accuracy of physics-informed learning in challenging scientific and engineering applications.",
+    "abstract_version": "published",
+    "abstract_source": "https://www.sciencedirect.com/science/article/abs/pii/S0010465526002195"
   },
   {
     "slug": "xyz-bulk-boundary-residuals",
@@ -307,7 +325,9 @@
     "hosted_pdf": "paper-xyz-bulk-boundary-residuals.pdf",
     "abstract": "We introduce a two-level residual construction for elliptic XYZ-type regular-derivative chains. The first level places a full two-spin Pauli W-envelope into the ordinary Yang–Baxter residual and closes the bulk sector, inside a nonsingular finite-coefficient leakage chart and a selected equal-orientation component, onto Baxter’s elliptic eight-vertex branch. The second level places a full operator-valued boundary V-envelope into the reflection residual and records a boundary residual-reduction ledger which isolates an explicit boundary-extension candidate carrying an antisymmetric impurity-algebra coupling outside the displayed factorized dressing span. We then insert the closed bulk object and the ledger-retained boundary object into a double-row trace functional and compute its normalized regular derivative, obtaining an algebra-valued XYZ-type regular-derivative operator with a boundary-extension impurity. In physical terms, this object gives a residual-level route from elliptic eight-vertex bulk weights to an open XYZ spin-1/2 chain with an algebra-valued boundary impurity. The construction does not claim a complete reflection-equation certificate for the displayed boundary object; rather, it separates the proven bulk closure, the boundary residual-reduction diagnostic, and the resulting regular-derivative algebraic operator.",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "license_source": "https://repo.scoap3.org/records/109071"
+    "license_source": "https://repo.scoap3.org/records/109071",
+    "abstract_version": "published",
+    "abstract_source": "https://repo.scoap3.org/records/109071"
   },
   {
     "slug": "sodium-ion-battery-surrogate",
@@ -355,7 +375,10 @@
     "findings": [
       "RCA-PINN combines residual learning and channel attention in the surrogate architecture.",
       "Training, validation and held-out test sets are separate. The reported comparison concerns the single-particle model under the evaluated conditions."
-    ]
+    ],
+    "abstract": "Sodium-ion batteries (SIBs) are promising for large-scale energy storage, but physics-based electrochemical models often face a trade-off between computational cost and predictive capability. In this work, we develop a residual-channel attention physics-informed neural network (RCA-PINN) as a surrogate for a sodium-ion battery single-particle model (SPM) under tested constant-current discharge conditions. Relative to a standard feed-forward PINN, the proposed architecture introduces residual connections and channel-attention modules to improve optimization stability and adaptive feature weighting during training. Using synthetic data generated by a finite-volume SPM solver, together with explicitly separated training, validation, and held-out test sets, we show that RCA-PINN improves prediction accuracy and repeated-run stability relative to a standard PINN under the benchmark conditions considered here. Additional comparisons with representative neural surrogates and sensitivity analyses of selected training settings are included to assess robustness, and runtime is compared with the numerical reference solver under the same benchmark protocol. The present study is intended as an architecture-focused proof-of-concept for SIB-SPM surrogate modeling rather than a demonstration of chemistry-invariant transfer, explicit stress-coupled diffusion learning in the final PDE residual, or hardware-validated real-time BMS deployment. These directions remain important topics for future work.",
+    "abstract_version": "published",
+    "abstract_source": "https://www.sciencedirect.com/science/article/pii/S037877532601116X"
   },
   {
     "slug": "open-xxz-boundary-closure",
@@ -395,7 +418,9 @@
     "hosted_pdf": "paper-open-xxz-boundary-closure.pdf",
     "abstract": "We formulate a boundary-residual-closure mechanism to systematically construct finite-parameter open XXZ Hamiltonians featuring non-diagonal boundary data. By retaining the standard trigonometric XXZ R-matrix, we promote the auxiliary boundary entries to operator-valued generators and establish the sixteen reflection-residual components as the defining relations of a boundary extension algebra. Reducing this algebraic system to its regular Hermitian scalar sector endogenously generates a non-diagonal six-vertex boundary representative, ensuring that the required amplitude and phase emerge prior to the formulation of the double-row transfer object. Subsequently, we embed this residual-generated representative into a mixed detuned double-row seed. By extracting the regularity-point logarithmic derivative of this composite structure, we derive an explicit Hermitian open XXZ Hamiltonian with a transverse left boundary field. Ultimately, this exact mathematical framework ensures the resulting system strictly recovers the standard diagonal open XXZ chain as its zero-amplitude anchor.",
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "license_source": "https://repo.scoap3.org/records/107227"
+    "license_source": "https://repo.scoap3.org/records/107227",
+    "abstract_version": "published",
+    "abstract_source": "https://repo.scoap3.org/records/107227"
   },
   {
     "slug": "fluorescence-apple-boiling",
@@ -449,7 +474,11 @@
     "findings": [
       "Peak fitting and feature selection separate overlapping fluorescence bands for the concentration models.",
       "Partial least squares gave the best concentration predictions among the evaluated models for both compounds. Their estimated concentrations peaked at different stages of boiling."
-    ]
+    ],
+    "abstract": "Thermal processing affects nutrient retention in fruits, yet quantitative in-process monitoring remains challenging. Excitation-emission matrix (EEM) fluorescence combined with principal component analysis (PCA) was used to track changes in nutritional components during apple boiling. Overlapped fluorescence bands were resolved using Gaussian multi-peak empirical function fitting to derive peak descriptors. re regions were screened using minimum redundancy-maximum relevance (mRMR) and 𝜒2 tests; the synthetic minority over-sampling technique (SMOTE) was used for class balancing. Support vector machine (SVM) achieved 90.84–97.76% accuracy for boiling-stage classification (𝜅 = 0.9019–0.9761). Partial least squares (PLS) provided the best concentration prediction for both vitamin B2 (𝑅2=0.9734, root mean square error (RMSE) = 0.0239) and salicylic acid (𝑅2=0.9614, RMSE = 0.0187). Kinetics showed distinct maxima: salicylic acid (11.588–28.796 ng/mL) peaked at 30–35 min (75–88 °C), while vitamin B2 (2.164–6.001 ng/mL) peaked at 54–58 min at 100 °C. This peak-shape-aware EEM machine-learning framework supports non-destructive, quantitative process monitoring for nutrient retention during thermal processing.",
+    "abstract_version": "published",
+    "abstract_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13091386/#d1e1921",
+    "abstract_license": "https://creativecommons.org/licenses/by-nc/4.0/"
   },
   {
     "slug": "lstm-pinn-electrohydrodynamic-flow",
@@ -487,7 +516,10 @@
     "findings": [
       "The recurrent architecture is used to represent spatial dependencies in the steady velocity field.",
       "The linked preprint reports better convergence, stability and prediction accuracy in its comparison with a multilayer-perceptron PINN."
-    ]
+    ],
+    "abstract": "Physics-Informed Neural Networks (PINNs) have demonstrated considerable success in solving complex fluid dynamics problems. However, their performance often deteriorates in regimes characterized by steep gradients, intricate boundary conditions, and stringent physical constraints, leading to convergence failures and numerical instabilities. To overcome these limitations, we propose a hybrid framework that integrates Long Short-Term Memory (LSTM) networks into the PINN architecture, enhancing its ability to capture spatial correlations in the steady-state velocity field of a two-dimensional charged fluid under an external electric field. Our results demonstrate that the LSTM-enhanced PINN model significantly outperforms conventional Multilayer Perceptron (MLP)-based PINNs in terms of convergence rate, numerical stability, and predictive accuracy. This innovative approach offers improved computational efficiency and reliability for modeling electrohydrodynamic flows, providing new insights and strategies for applications in microfluidics and nanofluidics.",
+    "abstract_version": "published",
+    "abstract_source": "https://www.sciencedirect.com/science/article/abs/pii/S002199912500868X"
   },
   {
     "slug": "gas-liquid-interface-modeling",
@@ -528,6 +560,9 @@
     "findings": [
       "The study evaluates the ability to recover interface motion separately from the surrounding flow fields.",
       "The reported reconstruction results apply to the simulated benchmark described in the publication."
-    ]
+    ],
+    "abstract": "Underwater explosion modeling faces a critical challenge of simultaneously resolving shock waves and gas–liquid interfaces, as traditional methods struggle to balance accuracy and computational efficiency. To address this, we develop a physics-informed neural network framework featuring a dual-network architecture, that one network learns flow-field variables (pressure, density, velocity) from simulation data, while another network tracks the gas–liquid interface despite lacking direct numerical solutions. Crucially, we introduce an interval-constraint training strategy that penalizes interface deviations beyond grid spacing limits, paired with a physics-preserving linear mapping of one-dimensional (1D) spherical Euler equations to ensure consistency. Our results show that this approach accurately reconstructs spatiotemporal fields from coarse-grid data, achieving superior computational efficiency over conventional computational fluid dynamics—enabling rapid, mesh-free blast-load analysis for near/far-field scenarios and extensibility to higher-dimensional problems.",
+    "abstract_version": "published",
+    "abstract_source": "https://doi.org/10.1063/5.0294253"
   }
 ]
