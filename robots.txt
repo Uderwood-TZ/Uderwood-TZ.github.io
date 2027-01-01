@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://uderwood-tz.github.io/sitemap.xml

@@ -1,0 +1,449 @@
+[
+  {
+    "slug": "hubbard-microscopic-conservation",
+    "topic": "integrable",
+    "terms": [
+      "square-lattice Hubbard model",
+      "local conserved quantities",
+      "interacting lattice fermions"
+    ],
+    "summary": "This paper studies the microscopic constraints on conserved quantities of the Hubbard model on a square lattice. It addresses the conservation problem directly at the level of the lattice Hamiltonian.",
+    "title": "Microscopic constraints on conserved quantities in the square-lattice Hubbard model",
+    "doi": "10.1016/j.physleta.2026.132504",
+    "authors": [
+      "Ze Tao"
+    ],
+    "bib_authors": [
+      "Tao, Ze"
+    ],
+    "journal": "Physics Letters A",
+    "year": 2027,
+    "date": "2027-03",
+    "volume": "607",
+    "issue": null,
+    "pages": "132504",
+    "article_number": "132504",
+    "openalex": "https://openalex.org/W7255235828",
+    "arxiv": null,
+    "open_full_text": null
+  },
+  {
+    "slug": "hubbard-tetrahedral-branches",
+    "topic": "integrable",
+    "terms": [
+      "two-dimensional Hubbard model",
+      "Majorana representation",
+      "tetrahedral branches",
+      "transfer operators"
+    ],
+    "summary": "An even-Majorana branch construction matches the hopping and interaction coefficients of the two-dimensional Hubbard Hamiltonian through the first logarithmic derivative of an anchored seed. The paper identifies an obstruction to descent between orientation quotients and exhibits a finite-size failure of seed commutativity. Constructing a commuting transfer family with that first derivative remains open.",
+    "title": "Tetrahedral branch structures and Hubbard Hamiltonian matching in two dimensions",
+    "doi": "10.1016/j.nuclphysb.2026.117759",
+    "authors": [
+      "Ze Tao"
+    ],
+    "bib_authors": [
+      "Tao, Ze"
+    ],
+    "journal": "Nuclear Physics B",
+    "year": 2027,
+    "date": "2027-01",
+    "volume": "1034",
+    "issue": null,
+    "pages": "117759",
+    "article_number": "117759",
+    "openalex": "https://openalex.org/W7251864009",
+    "arxiv": null,
+    "open_full_text": "https://www.sciencedirect.com/science/article/pii/S0550321326004621/pdf"
+  },
+  {
+    "slug": "uncertainty-pinn-strong-shocks",
+    "topic": "learning",
+    "terms": [
+      "hyperbolic conservation laws",
+      "strong shocks",
+      "uncertainty weighting",
+      "physics-informed neural networks"
+    ],
+    "summary": "This paper develops an uncertainty-modulated physics-informed neural network for hyperbolic conservation laws with strong shocks. It treats the competing components of training as a multi-task problem and uses uncertainty-based weighting to address gradient imbalance near discontinuities.",
+    "title": "Spatio-temporal uncertainty-modulated physics-informed neural networks for solving hyperbolic conservation laws with strong shocks",
+    "doi": "10.1016/j.enganabound.2026.106971",
+    "authors": [
+      "Darui Zhao",
+      "Ze Tao",
+      "Fujun Liu"
+    ],
+    "bib_authors": [
+      "Zhao, Darui",
+      "Tao, Ze",
+      "Liu, Fujun"
+    ],
+    "journal": "Engineering Analysis with Boundary Elements",
+    "year": 2026,
+    "date": "2026-11",
+    "volume": "192",
+    "issue": null,
+    "pages": "106971",
+    "article_number": "106971",
+    "openalex": "https://openalex.org/W7148358758",
+    "arxiv": "https://arxiv.org/abs/2604.00029",
+    "open_full_text": null
+  },
+  {
+    "slug": "pics-coupled-pdes",
+    "topic": "learning",
+    "terms": [
+      "coupled partial differential equations",
+      "partition of unity",
+      "information geometry",
+      "structural admissibility"
+    ],
+    "summary": "PICS is a neural solver for coupled partial differential equations. Its representation enforces structural admissibility, and the partition-of-unity construction lets the solver devote local capacity to regions that are hard to resolve. The paper develops this approach for coupled fields in multiphysics problems.",
+    "code": "https://github.com/Uderwood-TZ/PICS-A-Partition-of-unity-Information-geometric-Certified-Solver-for-Differential-Equations",
+    "title": "PICS: A partition-of-unity information-geometric certified solver for coupled partial differential equations",
+    "doi": "10.1016/j.camwa.2026.09.026",
+    "authors": [
+      "Ze Tao",
+      "Hongfu Zhou",
+      "Hanbing Liang",
+      "Fujun Liu"
+    ],
+    "bib_authors": [
+      "Tao, Ze",
+      "Zhou, Hongfu",
+      "Liang, Hanbing",
+      "Liu, Fujun"
+    ],
+    "journal": "Computers & Mathematics with Applications",
+    "year": 2026,
+    "date": "2026-11",
+    "volume": "222",
+    "issue": null,
+    "pages": "201-222",
+    "article_number": null,
+    "openalex": "https://openalex.org/W7140165752",
+    "arxiv": "https://arxiv.org/abs/2603.21271",
+    "open_full_text": null
+  },
+  {
+    "slug": "open-xy-nonsemisimple-boundary",
+    "topic": "integrable",
+    "terms": [
+      "open anisotropic XY chain",
+      "boundary reflection equation",
+      "free-fermion eight-vertex model",
+      "non-semisimple algebra"
+    ],
+    "summary": "The paper solves a reflection residual in a four-dimensional local coefficient algebra for the symmetric free-fermion eight-vertex model. The scalar quotient of the resulting double-row construction gives the anisotropic open XY Hamiltonian with diagonal boundary fields. The full construction retains the nonscalar boundary channels.",
+    "title": "Exact open anisotropic XY Hamiltonian from a non-semisimple boundary completion",
+    "doi": "10.1016/j.physletb.2026.140920",
+    "authors": [
+      "Ze Tao",
+      "Hao Yan",
+      "Fujun Liu"
+    ],
+    "bib_authors": [
+      "Tao, Ze",
+      "Yan, Hao",
+      "Liu, Fujun"
+    ],
+    "journal": "Physics Letters B",
+    "year": 2026,
+    "date": "2026-10",
+    "volume": "881",
+    "issue": null,
+    "pages": "140920",
+    "article_number": "140920",
+    "openalex": "https://openalex.org/W7208814691",
+    "arxiv": null,
+    "open_full_text": "https://www.sciencedirect.com/science/article/pii/S0370269326007707/pdf"
+  },
+  {
+    "slug": "fermionic-eight-vertex-lax-pair",
+    "topic": "integrable",
+    "terms": [
+      "lattice Lax pair",
+      "fermionic eight-vertex model",
+      "Bazhanov–Stroganov extension",
+      "Yang–Baxter equation"
+    ],
+    "summary": "The paper constructs a four-sector two-spin extension of a fermionic eight-vertex operator. On a specified nondegenerate chart, projecting the Yang–Baxter residual selects a factorized regular branch connected to the ordinary sector. The branch gives two commuting anisotropic transverse-field XY Hamiltonians and a factorized lattice Lax pair.",
+    "title": "The factorized lattice Lax pair for a minimal two-spin fermionic Bazhanov–Stroganov extension",
+    "doi": "10.1016/j.nuclphysb.2026.117630",
+    "authors": [
+      "Ze Tao"
+    ],
+    "bib_authors": [
+      "Tao, Ze"
+    ],
+    "journal": "Nuclear Physics B",
+    "year": 2026,
+    "date": "2026-09",
+    "volume": "1030",
+    "issue": null,
+    "pages": "117630",
+    "article_number": "117630",
+    "openalex": "https://openalex.org/W7203701533",
+    "arxiv": null,
+    "open_full_text": "https://www.sciencedirect.com/science/article/pii/S0550321326003342/pdf"
+  },
+  {
+    "slug": "lnn-pinn-liquid-residual-blocks",
+    "topic": "learning",
+    "terms": [
+      "physics-informed neural networks",
+      "liquid residual gating",
+      "neural PDE solvers",
+      "physics-only training"
+    ],
+    "summary": "LNN-PINN adds liquid residual gates to the hidden layers of a physics-informed neural network. The comparisons keep the sampling strategy and loss formulation fixed so the effect of the architecture can be studied separately from changes to the physics setup.",
+    "code": "https://github.com/Uderwood-TZ/LNN-PINN-A-Unified-Physics-Only-Training-Framework-with-Liquid-Residual-Blocks",
+    "title": "LNN-PINN: A unified physics-only training framework with liquid residual blocks",
+    "doi": "10.1016/j.cpc.2026.110237",
+    "authors": [
+      "Ze Tao",
+      "Hanxuan Wang",
+      "Fujun Liu"
+    ],
+    "bib_authors": [
+      "Tao, Ze",
+      "Wang, Hanxuan",
+      "Liu, Fujun"
+    ],
+    "journal": "Computer Physics Communications",
+    "year": 2026,
+    "date": "2026-09",
+    "volume": "326",
+    "issue": null,
+    "pages": "110237",
+    "article_number": "110237",
+    "openalex": "https://openalex.org/W7162207668",
+    "arxiv": "https://arxiv.org/abs/2508.08935",
+    "open_full_text": null
+  },
+  {
+    "slug": "xyz-bulk-boundary-residuals",
+    "topic": "integrable",
+    "terms": [
+      "XYZ spin chain",
+      "elliptic eight-vertex model",
+      "boundary impurity",
+      "Yang–Baxter residual"
+    ],
+    "summary": "The bulk residual closes on Baxter’s elliptic eight-vertex branch within the specified chart and orientation component. A separate boundary reduction identifies an impurity candidate and yields an algebra-valued regular-derivative operator. The reduction does not establish a complete reflection-equation certificate for that candidate.",
+    "title": "Bulk residual closure and boundary residual reduction for elliptic XYZ-type regular-derivative chains",
+    "doi": "10.1016/j.nuclphysb.2026.117586",
+    "authors": [
+      "Ze Tao",
+      "Minghui Sun",
+      "Fujun Liu"
+    ],
+    "bib_authors": [
+      "Tao, Ze",
+      "Sun, Minghui",
+      "Liu, Fujun"
+    ],
+    "journal": "Nuclear Physics B",
+    "year": 2026,
+    "date": "2026-08",
+    "volume": "1029",
+    "issue": null,
+    "pages": "117586",
+    "article_number": "117586",
+    "openalex": "https://openalex.org/W7167889120",
+    "arxiv": null,
+    "open_full_text": "https://www.sciencedirect.com/science/article/pii/S0550321326002907/pdf"
+  },
+  {
+    "slug": "sodium-ion-battery-surrogate",
+    "topic": "applications",
+    "terms": [
+      "sodium-ion battery",
+      "single-particle model",
+      "residual-channel attention",
+      "surrogate modeling"
+    ],
+    "summary": "The study uses a physics-informed neural network with residual-channel attention as a surrogate for the single-particle model of a sodium-ion battery. Its scope is electrochemical surrogate modeling at the single-particle model level.",
+    "title": "Residual-channel attention physics-informed neural network for surrogate modeling of a sodium-ion battery single-particle model",
+    "doi": "10.1016/j.jpowsour.2026.240366",
+    "authors": [
+      "Minghui Sun",
+      "Fujun Liu",
+      "Tianyue Xue",
+      "Ruihan Wu",
+      "Ze Tao",
+      "Jianing Zhu",
+      "Shengbo Zhang",
+      "Ji Yan"
+    ],
+    "bib_authors": [
+      "Sun, Minghui",
+      "Liu, Fujun",
+      "Xue, Tianyue",
+      "Wu, Ruihan",
+      "Tao, Ze",
+      "Zhu, Jianing",
+      "Zhang, Shengbo",
+      "Yan, Ji"
+    ],
+    "journal": "Journal of Power Sources",
+    "year": 2026,
+    "date": "2026-08",
+    "volume": "682",
+    "issue": null,
+    "pages": "240366",
+    "article_number": "240366",
+    "openalex": "https://openalex.org/W7161061450",
+    "arxiv": null,
+    "open_full_text": null
+  },
+  {
+    "slug": "open-xxz-boundary-closure",
+    "topic": "integrable",
+    "terms": [
+      "open XXZ chain",
+      "boundary residual closure",
+      "non-diagonal boundary fields",
+      "six-vertex model"
+    ],
+    "summary": "The reflection residual defines a boundary extension algebra for the trigonometric XXZ R-matrix. Its regular Hermitian scalar sector gives a non-diagonal boundary representative. The regular derivative of a detuned double-row construction then yields an open XXZ Hamiltonian with a transverse left boundary field, reducing to the diagonal chain at zero amplitude.",
+    "title": "Algebraic construction of finite-parameter open XXZ Hamiltonians via boundary residual closure",
+    "doi": "10.1016/j.nuclphysb.2026.117505",
+    "authors": [
+      "Ze Tao",
+      "Fujun Liu"
+    ],
+    "bib_authors": [
+      "Tao, Ze",
+      "Liu, Fujun"
+    ],
+    "journal": "Nuclear Physics B",
+    "year": 2026,
+    "date": "2026-07",
+    "volume": "1028",
+    "issue": null,
+    "pages": "117505",
+    "article_number": "117505",
+    "openalex": "https://openalex.org/W7161180013",
+    "arxiv": null,
+    "open_full_text": "https://www.sciencedirect.com/science/article/pii/S0550321326002129/pdf"
+  },
+  {
+    "slug": "fluorescence-apple-boiling",
+    "topic": "applications",
+    "terms": [
+      "excitation–emission matrix fluorescence",
+      "riboflavin",
+      "salicylic acid",
+      "food process monitoring"
+    ],
+    "summary": "The study tracks salicylic acid and vitamin B2 during apple boiling using excitation–emission fluorescence spectra. It combines fitted fluorescence peak descriptors with machine learning to distinguish boiling stages and estimate the two compounds’ concentrations.",
+    "title": "Dynamic monitoring of salicylic acid and vitamin B2 during the apple boiling process based on fluorescence spectroscopy and machine learning",
+    "doi": "10.1016/j.fochx.2026.103818",
+    "authors": [
+      "Haoran Xu",
+      "Jiaqi Zheng",
+      "Ze Tao",
+      "Yong Tan",
+      "Xia Xiao",
+      "Chunyu Liu",
+      "Xing Teng",
+      "Zheng Li",
+      "Yi Zhang",
+      "Ye Wang",
+      "Xin Chen"
+    ],
+    "bib_authors": [
+      "Xu, Haoran",
+      "Zheng, Jiaqi",
+      "Tao, Ze",
+      "Tan, Yong",
+      "Xiao, Xia",
+      "Liu, Chunyu",
+      "Teng, Xing",
+      "Li, Zheng",
+      "Zhang, Yi",
+      "Wang, Ye",
+      "Chen, Xin"
+    ],
+    "journal": "Food Chemistry: X",
+    "year": 2026,
+    "date": "2026-04",
+    "volume": "35",
+    "issue": null,
+    "pages": "103818",
+    "article_number": "103818",
+    "openalex": "https://openalex.org/W7150803983",
+    "arxiv": null,
+    "open_full_text": "https://doi.org/10.1016/j.fochx.2026.103818"
+  },
+  {
+    "slug": "lstm-pinn-electrohydrodynamic-flow",
+    "topic": "learning",
+    "terms": [
+      "steady electrohydrodynamics",
+      "long short-term memory",
+      "charged-fluid flow",
+      "physics-informed neural networks"
+    ],
+    "summary": "This paper combines long short-term memory with physics-informed learning for steady two-dimensional electrohydrodynamic flow. The recurrent component is used to represent spatial correlations in a charged fluid subject to an external electric field.",
+    "title": "LSTM-PINN: An hybrid method for prediction of steady-state electrohydrodynamic flow",
+    "doi": "10.1016/j.jcp.2025.114586",
+    "authors": [
+      "Ze Tao",
+      "Ke Xu",
+      "Fujun Liu"
+    ],
+    "bib_authors": [
+      "Tao, Ze",
+      "Xu, Ke",
+      "Liu, Fujun"
+    ],
+    "journal": "Journal of Computational Physics",
+    "year": 2026,
+    "date": "2026-03",
+    "volume": "548",
+    "issue": null,
+    "pages": "114586",
+    "article_number": "114586",
+    "openalex": "https://openalex.org/W7114927338",
+    "arxiv": "https://arxiv.org/abs/2512.21614",
+    "open_full_text": null
+  },
+  {
+    "slug": "gas-liquid-interface-modeling",
+    "topic": "learning",
+    "terms": [
+      "gas–liquid interface",
+      "compressible multiphase flow",
+      "physics-informed neural networks"
+    ],
+    "summary": "This paper studies a physics-informed approach to tracking moving gas–liquid interfaces in a compressible-flow benchmark. The study focuses on reconstructing interface motion under conditions with sparse numerical reference data.",
+    "title": "Modeling dynamic gas–liquid interfaces in underwater explosions using interval-constrained physics-informed neural networks",
+    "doi": "10.1063/5.0294253",
+    "authors": [
+      "Fulin Xing",
+      "Junjie Li",
+      "Ze Tao",
+      "Fujun Liu",
+      "Yong Tan"
+    ],
+    "bib_authors": [
+      "Xing, Fulin",
+      "Li, Junjie",
+      "Tao, Ze",
+      "Liu, Fujun",
+      "Tan, Yong"
+    ],
+    "journal": "Physics of Fluids",
+    "year": 2025,
+    "date": "2025-11-01",
+    "volume": "37",
+    "issue": "11",
+    "pages": null,
+    "article_number": "116126",
+    "openalex": "https://openalex.org/W4416201081",
+    "arxiv": "https://arxiv.org/abs/2508.07633",
+    "open_full_text": null
+  }
+]
