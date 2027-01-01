@@ -2,6 +2,7 @@
 
 from html import escape
 from itertools import groupby
+from collections import Counter
 import json
 from pathlib import Path
 
@@ -24,7 +25,34 @@ TOPICS = {
     "applications": ("Applied modeling",
                      "Electrochemical surrogate models and fluorescence-based process monitoring."),
 }
+TOPIC_FILTERS = {
+    "integrable": "Integrable systems",
+    "learning": "Scientific machine learning",
+    "applications": "Applied modeling",
+}
 PERSON_ID = BASE + "#ze-tao"
+PUBLICATION_FILTER_SCRIPT = """<script>
+(() => {
+  const publications = document.querySelector('#publications');
+  const filters = [...publications.querySelectorAll('[data-filter]')];
+  const topic = new URLSearchParams(window.location.search).get('topic');
+  if (!topic || !filters.some(link => link.dataset.filter === topic)) return;
+
+  for (const link of filters) {
+    if (link.dataset.filter === topic) {
+      link.setAttribute('aria-current', 'true');
+    } else {
+      link.removeAttribute('aria-current');
+    }
+  }
+  for (const year of publications.querySelectorAll('.year-group')) {
+    const papers = [...year.querySelectorAll('[data-topic]')];
+    for (const paper of papers) paper.hidden = paper.dataset.topic !== topic;
+    year.hidden = papers.every(paper => paper.hidden);
+    publications.querySelector(`.year-nav a[href="#${year.id}"]`).hidden = year.hidden;
+  }
+})();
+</script>"""
 
 
 def meta(name, value, attribute="name"):
@@ -98,12 +126,17 @@ def bibliographic_line(paper):
 
 
 def home(papers):
+    counts = Counter(paper["topic"] for paper in papers)
     research = []
+    filters = [f'<a href="./#publications" data-filter="all" aria-current="true">All ({len(papers)})</a>']
     for key, (label, description) in TOPICS.items():
-        related = [paper for paper in papers if paper["topic"] == key][:2]
-        links = " · ".join(a(page_path(paper), paper["title"]) for paper in related)
-        research.append(f"<li><strong>{escape(label)}.</strong> {escape(description)}"
-                        f'<p class="paper-meta">{links}</p></li>')
+        target = f"?topic={key}#publications"
+        count = counts[key]
+        paper_label = "paper" if count == 1 else "papers"
+        research.append(f"<li><strong>{escape(label)}.</strong> {escape(description)} "
+                        f'<a class="topic-link" href="{target}" aria-label="View all {count} {paper_label} in '
+                        f'{escape(label)}">View all {count} {paper_label} →</a></li>')
+        filters.append(f'<a href="{target}" data-filter="{key}">{escape(TOPIC_FILTERS[key])} ({count})</a>')
     archive = []
     years = []
     for year, entries in groupby(papers, key=lambda paper: paper["year"]):
@@ -112,7 +145,7 @@ def home(papers):
         for paper in entries:
             authors = ", ".join(escape(name) for name in paper["authors"])
             article = a(page_path(paper), paper["title"])
-            records.append(f'<li><div class="publication-title">{article}</div>'
+            records.append(f'<li data-topic="{paper["topic"]}"><div class="publication-title">{article}</div>'
                            f'<div class="paper-meta">{authors}. {bibliographic_line(paper)}.</div></li>')
         archive.append(f'<div class="year-group" id="year-{year}"><h3>{year}</h3>'
                        f'<ul class="publication-list">{"".join(records)}</ul></div>')
@@ -134,9 +167,11 @@ def home(papers):
 </section>
 <section class="home-section" id="publications" aria-labelledby="publications-heading">
   <h2 id="publications-heading">Publications</h2>
+  <nav class="publication-filters" aria-label="Filter publications by research area">{"".join(filters)}</nav>
   <div class="inline-links year-nav" aria-label="Jump to publication year">{"".join(years)}</div>
   {"".join(archive)}
-</section>"""
+</section>
+{PUBLICATION_FILTER_SCRIPT}"""
     schema = {
         "@context": "https://schema.org",
         "@type": "ProfilePage",

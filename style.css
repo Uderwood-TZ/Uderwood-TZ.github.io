@@ -82,9 +82,12 @@ p { margin: 0 0 1rem; }
 .home-section { padding: 2.25rem 0; border-bottom: 1px solid var(--rule); }
 .research-list { list-style: none; padding: 0; margin: 0; }
 .research-list li { margin: 0 0 .8rem; max-width: 51rem; }
-.research-list a { font-weight: bold; }
+.topic-link { display: inline-block; font: 600 .89rem/1.5 var(--sans); }
 .home-section:last-child { border-bottom: 0; padding-bottom: 0; }
-.year-nav { margin: .8rem 0 1.45rem; }
+.publication-filters { gap: .35rem .45rem; margin: 1rem 0 .85rem; }
+.publication-filters a { border: 1px solid var(--rule); padding: .26rem .55rem; border-radius: .15rem; }
+.publication-filters a[aria-current] { color: white; border-color: var(--navy); background: var(--navy); }
+.year-nav { margin: .65rem 0 1.2rem; }
 .year-group {
   display: grid;
   grid-template-columns: 5rem minmax(0, 1fr);
@@ -94,8 +97,9 @@ p { margin: 0 0 1rem; }
 }
 .year-group h3 { font-weight: 400; font-size: 1.3rem; font-variant-numeric: oldstyle-nums; }
 .publication-list { list-style: none; margin: 0; padding: 0; }
-.publication-list li + li { padding-top: .9rem; border-top: 1px solid var(--rule); }
+.publication-list li:not([hidden]) ~ li:not([hidden]) { padding-top: .9rem; border-top: 1px solid var(--rule); }
 .publication-list li { padding-bottom: .85rem; }
+.year-group[hidden], .publication-list li[hidden], .year-nav a[hidden] { display: none; }
 .publication-title { font-weight: bold; }
 .paper-meta { color: var(--muted); line-height: 1.55; overflow-wrap: anywhere; }
 .paper-meta p { margin: .2rem 0 .35rem; }
