@@ -5,6 +5,9 @@ from itertools import groupby
 from collections import Counter
 import json
 from pathlib import Path
+import subprocess
+import sys
+import tempfile
 
 ROOT = Path(__file__).resolve().parent
 BASE = "https://uderwood-tz.github.io/"
@@ -67,8 +70,9 @@ def page_path(paper):
     return f"paper-{paper['slug']}.html"
 
 
-def shell(title, description, content, schema, *, path="", cite=(), paper=False, index=True):
+def shell(title, description, content, schema, *, path="", paper_head=None, index=True):
     prefix = "./"
+    paper = paper_head is not None
     canonical = f'<link rel="canonical" href="{BASE}{path}">' if index else ""
     metadata = "\n".join(filter(None, [
         meta("description", description), meta("robots", "" if index else "noindex"),
@@ -77,19 +81,17 @@ def shell(title, description, content, schema, *, path="", cite=(), paper=False,
         meta("og:url", BASE + path, "property") if index else "",
         meta("og:description", description, "property"),
         meta("og:image", BASE + "ze-tao.jpg", "property") if not paper and index else "",
-        *(meta(key, value) for key, value in cite),
     ]))
     graph = json.dumps(schema, ensure_ascii=False).replace("<", "\\u003c")
     structured = f'<script type="application/ld+json">{graph}</script>' if schema else ""
     main_class = ' class="paper-page"' if paper else ""
+    head = paper_head or f"<title>{escape(title)}</title>\n{metadata}\n{canonical}"
     return f"""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{escape(title)}</title>
-{metadata}
-{canonical}
+{head}
 <link rel="stylesheet" href="{prefix}style.css">
 {structured}
 </head>
@@ -201,19 +203,93 @@ def bibtex(paper):
     return f"@article{{tao{paper['year']}-{paper['slug']},\n" + ",\n".join(lines) + "\n}"
 
 
-def paper_page(paper):
+def paper_geo_head(paper):
+    """Use the original Paper-GEO snippet and add journal-specific fields."""
     path = page_path(paper)
+    doi_url = "https://doi.org/" + paper["doi"]
+    config = {
+        "title": paper["title"],
+        "authors": [{"name": name, **({"url": ORCID} if name == NAME else {})}
+                    for name in paper["authors"]],
+        "venue": f'{paper["journal"]} {paper["year"]}',
+        "publication_date": paper["date"].replace("-", "/"),
+        "page_url": BASE + path,
+        "links": {"Journal DOI": doi_url},
+        "arxiv_id": paper["arxiv"].rsplit("/", 1)[-1] if paper["arxiv"] else None,
+        "keywords": paper["terms"],
+        "tldr": paper["summary"],
+        "abstract": paper.get("abstract", ""),
+    }
+    with tempfile.TemporaryDirectory() as temp:
+        config_file = Path(temp) / "paper.json"
+        config_file.write_text(json.dumps(config, ensure_ascii=False), encoding="utf-8")
+        upstream_head = subprocess.run(
+            [sys.executable, "-I", "-X", "utf8", str(ROOT / "paper_geo_project_page.py"),
+             "snippet", "--config", str(config_file)],
+            check=True, capture_output=True, encoding="utf-8",
+        ).stdout
+
+    marker = '<script type="application/ld+json">'
+    before_schema, found, after = upstream_head.partition(marker)
+    if not found:
+        raise ValueError(f"Paper-GEO did not emit structured data for {paper['doi']}")
+    schema = json.loads(after.partition("</script>")[0])
+    schema.update({
+        "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": paper["doi"]},
+        "isPartOf": {"@type": "Periodical", "name": paper["journal"]},
+        "description": paper["summary"],
+        "inLanguage": "en",
+    })
+    if not paper.get("abstract"):
+        schema.pop("abstract", None)
+    for author in schema["author"]:
+        if author["name"] == NAME:
+            author.update({"@id": PERSON_ID, "sameAs": ORCID})
+    added = [
+        meta("citation_journal_title", paper["journal"]), meta("citation_doi", paper["doi"]),
+        meta("citation_volume", paper["volume"]), meta("citation_issue", paper["issue"]),
+        meta("og:url", BASE + path, "property"),
+    ]
+    if paper["article_number"]:
+        added.append(meta("citation_firstpage", paper["article_number"]))
+    elif paper["pages"]:
+        start, _, end = paper["pages"].partition("-")
+        added.extend([meta("citation_firstpage", start), meta("citation_lastpage", end)])
+    if paper.get("hosted_pdf"):
+        # The original snippet assumes a directory URL. These pages have flat .html URLs.
+        pdf_url = BASE + paper["hosted_pdf"]
+        added.append(meta("citation_pdf_url", pdf_url))
+        schema.update({"license": paper["license"], "encoding": {
+            "@type": "MediaObject", "contentUrl": pdf_url, "encodingFormat": "application/pdf",
+        }})
+    details = "\n".join(filter(None, added))
+    structured = json.dumps(schema, ensure_ascii=False, indent=2).replace("<", "\\u003c")
+    return f"{before_schema}{details}\n{marker}\n{structured}\n</script>"
+
+
+def paper_page(paper):
     doi_url = "https://doi.org/" + paper["doi"]
     links = [a(doi_url, "Publisher (DOI)")]
     if paper["arxiv"]:
         links.append(a(paper["arxiv"], "arXiv preprint"))
-    if paper["open_full_text"] and paper["open_full_text"] != doi_url:
+    if paper.get("hosted_pdf"):
+        links.append(a(paper["hosted_pdf"], "Published PDF"))
+    elif paper["open_full_text"] and paper["open_full_text"] != doi_url:
         links.append(a(paper["open_full_text"], "Open full text"))
     if paper.get("code"):
         links.append(a(paper["code"], "Code"))
     authors = ", ".join(escape(name) for name in paper["authors"])
     terms = "".join(f"<li>{escape(term)}</li>" for term in paper["terms"])
     source_links = a(paper["openalex"], "OpenAlex record")
+    findings = "".join(f"<li>{escape(finding)}</li>" for finding in paper.get("findings", []))
+    findings_section = (f'<section aria-labelledby="findings"><h2 id="findings">Key findings</h2>'
+                        f'<ul>{findings}</ul></section>') if findings else ""
+    abstract_section = ""
+    if paper.get("abstract"):
+        notice = (f'Published abstract and PDF released under {a(paper["license"], "CC BY 4.0")}. '
+                  f'{a(paper["license_source"], "SCOAP³ record")}.')
+        abstract_section = (f'<section aria-labelledby="abstract"><h2 id="abstract">Abstract</h2>'
+                            f'<p>{escape(paper["abstract"])}</p><p class="paper-meta">{notice}</p></section>')
     content = f"""<article>
   <p class="back">{a("./index.html#publications", "← All publications")}</p>
   <h1>{escape(paper["title"])}</h1>
@@ -222,39 +298,18 @@ def paper_page(paper):
     <p>{bibliographic_line(paper)}</p>
   </div>
   <div class="inline-links">{"".join(links)}</div>
-  <section aria-labelledby="summary"><h2 id="summary">Research summary</h2>
+  <section aria-labelledby="summary"><h2 id="summary">TL;DR</h2>
     <p>{escape(paper["summary"])}</p>
     <ul class="topics" aria-label="Topics">{terms}</ul>
   </section>
+  {findings_section}
+  {abstract_section}
   <section aria-labelledby="citation"><h2 id="citation">BibTeX</h2>
     <pre><code>{escape(bibtex(paper))}</code></pre>
     <div class="inline-links">{source_links}</div>
   </section>
 </article>"""
-    authors_schema = [
-        {"@type": "Person", "name": name, **({"@id": PERSON_ID, "sameAs": ORCID} if name == NAME else {})}
-        for name in paper["authors"]
-    ]
-    schema = {
-        "@context": "https://schema.org", "@type": "ScholarlyArticle",
-        "headline": paper["title"], "author": authors_schema,
-        "url": BASE + path, "sameAs": [doi_url] + ([paper["arxiv"]] if paper["arxiv"] else []),
-        "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": paper["doi"]},
-        "datePublished": paper["date"], "inLanguage": "en",
-        "description": paper["summary"], "keywords": paper["terms"],
-        "isPartOf": {"@type": "Periodical", "name": paper["journal"]},
-    }
-    # Google Scholar citation dates use slashes. Keep the precision of the publisher record.
-    cite = [("citation_title", paper["title"]), ("citation_publication_date", paper["date"].replace("-", "/")),
-            ("citation_journal_title", paper["journal"]), ("citation_doi", paper["doi"]),
-            ("citation_volume", paper["volume"]), ("citation_issue", paper["issue"])]
-    if paper["article_number"]:
-        cite.append(("citation_firstpage", paper["article_number"]))
-    elif paper["pages"]:
-        start, _, end = paper["pages"].partition("-")
-        cite.extend([("citation_firstpage", start), ("citation_lastpage", end)])
-    cite.extend(("citation_author", name) for name in paper["authors"])
-    return shell(f"{paper['title']} | Ze Tao", paper["summary"], content, schema, path=path, cite=cite, paper=True)
+    return shell(paper["title"], paper["summary"], content, {}, paper_head=paper_geo_head(paper))
 
 
 def build():

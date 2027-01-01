@@ -3,24 +3,70 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LNN-PINN: A unified physics-only training framework with liquid residual blocks | Ze Tao</title>
-<meta name="description" content="LNN-PINN adds liquid residual gates to the hidden layers of a physics-informed neural network. The comparisons keep the sampling strategy and loss formulation fixed so the effect of the architecture can be studied separately from changes to the physics setup.">
-<meta property="og:type" content="article">
-<meta property="og:title" content="LNN-PINN: A unified physics-only training framework with liquid residual blocks | Ze Tao">
-<meta property="og:url" content="https://uderwood-tz.github.io/paper-lnn-pinn-liquid-residual-blocks.html">
-<meta property="og:description" content="LNN-PINN adds liquid residual gates to the hidden layers of a physics-informed neural network. The comparisons keep the sampling strategy and loss formulation fixed so the effect of the architecture can be studied separately from changes to the physics setup.">
+<title>LNN-PINN: A unified physics-only training framework with liquid residual blocks (Computer Physics Communications 2026)</title>
+<meta name="description" content="LNN-PINN adds liquid residual gates to the hidden layers of a physics-informed neural network. The benchmark comparisons keep sampling, loss composition and training settings fixed to isolate the architectural change.">
 <meta name="citation_title" content="LNN-PINN: A unified physics-only training framework with liquid residual blocks">
-<meta name="citation_publication_date" content="2026/09">
-<meta name="citation_journal_title" content="Computer Physics Communications">
-<meta name="citation_doi" content="10.1016/j.cpc.2026.110237">
-<meta name="citation_volume" content="326">
-<meta name="citation_firstpage" content="110237">
 <meta name="citation_author" content="Ze Tao">
 <meta name="citation_author" content="Hanxuan Wang">
 <meta name="citation_author" content="Fujun Liu">
+<meta name="citation_publication_date" content="2026/09">
+<meta name="citation_arxiv_id" content="2508.08935">
+<meta property="og:type" content="article">
+<meta property="og:title" content="LNN-PINN: A unified physics-only training framework with liquid residual blocks">
+<meta property="og:description" content="LNN-PINN adds liquid residual gates to the hidden layers of a physics-informed neural network. The benchmark comparisons keep sampling, loss composition and training settings fixed to isolate the architectural change.">
+
 <link rel="canonical" href="https://uderwood-tz.github.io/paper-lnn-pinn-liquid-residual-blocks.html">
+<meta name="twitter:card" content="summary">
+<meta name="citation_journal_title" content="Computer Physics Communications">
+<meta name="citation_doi" content="10.1016/j.cpc.2026.110237">
+<meta name="citation_volume" content="326">
+<meta property="og:url" content="https://uderwood-tz.github.io/paper-lnn-pinn-liquid-residual-blocks.html">
+<meta name="citation_firstpage" content="110237">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "LNN-PINN: A unified physics-only training framework with liquid residual blocks",
+  "name": "LNN-PINN: A unified physics-only training framework with liquid residual blocks",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Ze Tao",
+      "url": "https://orcid.org/0009-0004-0202-3641",
+      "@id": "https://uderwood-tz.github.io/#ze-tao",
+      "sameAs": "https://orcid.org/0009-0004-0202-3641"
+    },
+    {
+      "@type": "Person",
+      "name": "Hanxuan Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Fujun Liu"
+    }
+  ],
+  "datePublished": "2026-09",
+  "keywords": "physics-informed neural networks, liquid residual gating, neural PDE solvers, physics-only training, LNN-PINN",
+  "sameAs": [
+    "https://arxiv.org/abs/2508.08935",
+    "https://doi.org/10.1016/j.cpc.2026.110237"
+  ],
+  "url": "https://uderwood-tz.github.io/paper-lnn-pinn-liquid-residual-blocks.html",
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "Computer Physics Communications"
+  },
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.1016/j.cpc.2026.110237"
+  },
+  "description": "LNN-PINN adds liquid residual gates to the hidden layers of a physics-informed neural network. The benchmark comparisons keep sampling, loss composition and training settings fixed to isolate the architectural change.",
+  "inLanguage": "en"
+}
+</script>
 <link rel="stylesheet" href="./style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "LNN-PINN: A unified physics-only training framework with liquid residual blocks", "author": [{"@type": "Person", "name": "Ze Tao", "@id": "https://uderwood-tz.github.io/#ze-tao", "sameAs": "https://orcid.org/0009-0004-0202-3641"}, {"@type": "Person", "name": "Hanxuan Wang"}, {"@type": "Person", "name": "Fujun Liu"}], "url": "https://uderwood-tz.github.io/paper-lnn-pinn-liquid-residual-blocks.html", "sameAs": ["https://doi.org/10.1016/j.cpc.2026.110237", "https://arxiv.org/abs/2508.08935"], "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1016/j.cpc.2026.110237"}, "datePublished": "2026-09", "inLanguage": "en", "description": "LNN-PINN adds liquid residual gates to the hidden layers of a physics-informed neural network. The comparisons keep the sampling strategy and loss formulation fixed so the effect of the architecture can be studied separately from changes to the physics setup.", "keywords": ["physics-informed neural networks", "liquid residual gating", "neural PDE solvers", "physics-only training"], "isPartOf": {"@type": "Periodical", "name": "Computer Physics Communications"}}</script>
+
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -42,10 +88,12 @@
     <p><cite>Computer Physics Communications</cite> 326, 110237 (2026)</p>
   </div>
   <div class="inline-links"><a href="https://doi.org/10.1016/j.cpc.2026.110237">Publisher (DOI)</a><a href="https://arxiv.org/abs/2508.08935">arXiv preprint</a><a href="https://github.com/Uderwood-TZ/LNN-PINN-A-Unified-Physics-Only-Training-Framework-with-Liquid-Residual-Blocks">Code</a></div>
-  <section aria-labelledby="summary"><h2 id="summary">Research summary</h2>
-    <p>LNN-PINN adds liquid residual gates to the hidden layers of a physics-informed neural network. The comparisons keep the sampling strategy and loss formulation fixed so the effect of the architecture can be studied separately from changes to the physics setup.</p>
-    <ul class="topics" aria-label="Topics"><li>physics-informed neural networks</li><li>liquid residual gating</li><li>neural PDE solvers</li><li>physics-only training</li></ul>
+  <section aria-labelledby="summary"><h2 id="summary">TL;DR</h2>
+    <p>LNN-PINN adds liquid residual gates to the hidden layers of a physics-informed neural network. The benchmark comparisons keep sampling, loss composition and training settings fixed to isolate the architectural change.</p>
+    <ul class="topics" aria-label="Topics"><li>physics-informed neural networks</li><li>liquid residual gating</li><li>neural PDE solvers</li><li>physics-only training</li><li>LNN-PINN</li></ul>
   </section>
+  <section aria-labelledby="findings"><h2 id="findings">Key findings</h2><ul><li>The gate modifies the hidden-layer mapping while retaining the physics constraints and the optimization pipeline.</li><li>The linked preprint reports lower root mean square error and mean absolute error in four matched benchmark comparisons.</li></ul></section>
+  
   <section aria-labelledby="citation"><h2 id="citation">BibTeX</h2>
     <pre><code>@article{tao2026-lnn-pinn-liquid-residual-blocks,
   author = {Tao, Ze and Wang, Hanxuan and Liu, Fujun},

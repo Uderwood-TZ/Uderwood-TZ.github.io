@@ -3,24 +3,70 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spatio-temporal uncertainty-modulated physics-informed neural networks for solving hyperbolic conservation laws with strong shocks | Ze Tao</title>
-<meta name="description" content="This paper develops an uncertainty-modulated physics-informed neural network for hyperbolic conservation laws with strong shocks. It treats the competing components of training as a multi-task problem and uses uncertainty-based weighting to address gradient imbalance near discontinuities.">
-<meta property="og:type" content="article">
-<meta property="og:title" content="Spatio-temporal uncertainty-modulated physics-informed neural networks for solving hyperbolic conservation laws with strong shocks | Ze Tao">
-<meta property="og:url" content="https://uderwood-tz.github.io/paper-uncertainty-pinn-strong-shocks.html">
-<meta property="og:description" content="This paper develops an uncertainty-modulated physics-informed neural network for hyperbolic conservation laws with strong shocks. It treats the competing components of training as a multi-task problem and uses uncertainty-based weighting to address gradient imbalance near discontinuities.">
+<title>Spatio-temporal uncertainty-modulated physics-informed neural networks for solving hyperbolic conservation laws with strong shocks (Engineering Analysis with Boundary Elements 2026)</title>
+<meta name="description" content="UM-PINN treats training for hyperbolic conservation laws with strong shocks as a multi-task learning problem. Spatial masking and uncertainty-based weighting balance loss contributions near discontinuities.">
 <meta name="citation_title" content="Spatio-temporal uncertainty-modulated physics-informed neural networks for solving hyperbolic conservation laws with strong shocks">
-<meta name="citation_publication_date" content="2026/11">
-<meta name="citation_journal_title" content="Engineering Analysis with Boundary Elements">
-<meta name="citation_doi" content="10.1016/j.enganabound.2026.106971">
-<meta name="citation_volume" content="192">
-<meta name="citation_firstpage" content="106971">
 <meta name="citation_author" content="Darui Zhao">
 <meta name="citation_author" content="Ze Tao">
 <meta name="citation_author" content="Fujun Liu">
+<meta name="citation_publication_date" content="2026/11">
+<meta name="citation_arxiv_id" content="2604.00029">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Spatio-temporal uncertainty-modulated physics-informed neural networks for solving hyperbolic conservation laws with strong shocks">
+<meta property="og:description" content="UM-PINN treats training for hyperbolic conservation laws with strong shocks as a multi-task learning problem. Spatial masking and uncertainty-based weighting balance loss contributions near discontinuities.">
+
 <link rel="canonical" href="https://uderwood-tz.github.io/paper-uncertainty-pinn-strong-shocks.html">
+<meta name="twitter:card" content="summary">
+<meta name="citation_journal_title" content="Engineering Analysis with Boundary Elements">
+<meta name="citation_doi" content="10.1016/j.enganabound.2026.106971">
+<meta name="citation_volume" content="192">
+<meta property="og:url" content="https://uderwood-tz.github.io/paper-uncertainty-pinn-strong-shocks.html">
+<meta name="citation_firstpage" content="106971">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Spatio-temporal uncertainty-modulated physics-informed neural networks for solving hyperbolic conservation laws with strong shocks",
+  "name": "Spatio-temporal uncertainty-modulated physics-informed neural networks for solving hyperbolic conservation laws with strong shocks",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Darui Zhao"
+    },
+    {
+      "@type": "Person",
+      "name": "Ze Tao",
+      "url": "https://orcid.org/0009-0004-0202-3641",
+      "@id": "https://uderwood-tz.github.io/#ze-tao",
+      "sameAs": "https://orcid.org/0009-0004-0202-3641"
+    },
+    {
+      "@type": "Person",
+      "name": "Fujun Liu"
+    }
+  ],
+  "datePublished": "2026-11",
+  "keywords": "hyperbolic conservation laws, strong shocks, uncertainty weighting, physics-informed neural networks, UM-PINN",
+  "sameAs": [
+    "https://arxiv.org/abs/2604.00029",
+    "https://doi.org/10.1016/j.enganabound.2026.106971"
+  ],
+  "url": "https://uderwood-tz.github.io/paper-uncertainty-pinn-strong-shocks.html",
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "Engineering Analysis with Boundary Elements"
+  },
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.1016/j.enganabound.2026.106971"
+  },
+  "description": "UM-PINN treats training for hyperbolic conservation laws with strong shocks as a multi-task learning problem. Spatial masking and uncertainty-based weighting balance loss contributions near discontinuities.",
+  "inLanguage": "en"
+}
+</script>
 <link rel="stylesheet" href="./style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Spatio-temporal uncertainty-modulated physics-informed neural networks for solving hyperbolic conservation laws with strong shocks", "author": [{"@type": "Person", "name": "Darui Zhao"}, {"@type": "Person", "name": "Ze Tao", "@id": "https://uderwood-tz.github.io/#ze-tao", "sameAs": "https://orcid.org/0009-0004-0202-3641"}, {"@type": "Person", "name": "Fujun Liu"}], "url": "https://uderwood-tz.github.io/paper-uncertainty-pinn-strong-shocks.html", "sameAs": ["https://doi.org/10.1016/j.enganabound.2026.106971", "https://arxiv.org/abs/2604.00029"], "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1016/j.enganabound.2026.106971"}, "datePublished": "2026-11", "inLanguage": "en", "description": "This paper develops an uncertainty-modulated physics-informed neural network for hyperbolic conservation laws with strong shocks. It treats the competing components of training as a multi-task problem and uses uncertainty-based weighting to address gradient imbalance near discontinuities.", "keywords": ["hyperbolic conservation laws", "strong shocks", "uncertainty weighting", "physics-informed neural networks"], "isPartOf": {"@type": "Periodical", "name": "Engineering Analysis with Boundary Elements"}}</script>
+
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -42,10 +88,12 @@
     <p><cite>Engineering Analysis with Boundary Elements</cite> 192, 106971 (2026)</p>
   </div>
   <div class="inline-links"><a href="https://doi.org/10.1016/j.enganabound.2026.106971">Publisher (DOI)</a><a href="https://arxiv.org/abs/2604.00029">arXiv preprint</a></div>
-  <section aria-labelledby="summary"><h2 id="summary">Research summary</h2>
-    <p>This paper develops an uncertainty-modulated physics-informed neural network for hyperbolic conservation laws with strong shocks. It treats the competing components of training as a multi-task problem and uses uncertainty-based weighting to address gradient imbalance near discontinuities.</p>
-    <ul class="topics" aria-label="Topics"><li>hyperbolic conservation laws</li><li>strong shocks</li><li>uncertainty weighting</li><li>physics-informed neural networks</li></ul>
+  <section aria-labelledby="summary"><h2 id="summary">TL;DR</h2>
+    <p>UM-PINN treats training for hyperbolic conservation laws with strong shocks as a multi-task learning problem. Spatial masking and uncertainty-based weighting balance loss contributions near discontinuities.</p>
+    <ul class="topics" aria-label="Topics"><li>hyperbolic conservation laws</li><li>strong shocks</li><li>uncertainty weighting</li><li>physics-informed neural networks</li><li>UM-PINN</li></ul>
   </section>
+  <section aria-labelledby="findings"><h2 id="findings">Key findings</h2><ul><li>A gradient-based spatial mask and learnable variance weights adjust the balance of the PDE residual and initial-condition losses.</li><li>The linked preprint evaluates shock resolution on the Sod shock tube, the Shu–Osher problem, and a two-dimensional Riemann problem.</li></ul></section>
+  
   <section aria-labelledby="citation"><h2 id="citation">BibTeX</h2>
     <pre><code>@article{tao2026-uncertainty-pinn-strong-shocks,
   author = {Zhao, Darui and Tao, Ze and Liu, Fujun},

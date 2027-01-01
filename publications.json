@@ -4,10 +4,12 @@
     "topic": "integrable",
     "terms": [
       "square-lattice Hubbard model",
-      "local conserved quantities",
-      "interacting lattice fermions"
+      "local conserved charges",
+      "connected-cluster bootstrap",
+      "double occupancy",
+      "resonant two-particle scattering"
     ],
-    "summary": "This paper studies the microscopic constraints on conserved quantities of the Hubbard model on a square lattice. It addresses the conservation problem directly at the level of the lattice Hamiltonian.",
+    "summary": "The square-lattice Hubbard model is used to test which local charges can survive when hopping and interactions are both present. At strong coupling the paper counts 46 three-site spin and pseudospin scalars that preserve double occupancy, including 27 with exact three-site support. A separate weak-coupling result constrains smooth leading occupation weights under a finite nonforward dressing hypothesis.",
     "title": "Microscopic constraints on conserved quantities in the square-lattice Hubbard model",
     "doi": "10.1016/j.physleta.2026.132504",
     "authors": [
@@ -25,18 +27,22 @@
     "article_number": "132504",
     "openalex": "https://openalex.org/W7255235828",
     "arxiv": null,
-    "open_full_text": null
+    "open_full_text": null,
+    "findings": [
+      "A hop that preserves double occupancy obstructs first-order continuation of the proposed antisymmetric bilocal spin vector.",
+      "For a finite nonforward two-particle dressing kernel, resonant scattering restricts smooth occupation weights to a constant plus a multiple of the band energy. Pseudospin symmetry leaves the band-energy weight as the independent scalar leading term in this class."
+    ]
   },
   {
     "slug": "hubbard-tetrahedral-branches",
     "topic": "integrable",
     "terms": [
       "two-dimensional Hubbard model",
-      "Majorana representation",
+      "even-Majorana representation",
       "tetrahedral branches",
-      "transfer operators"
+      "transfer operator commutativity"
     ],
-    "summary": "An even-Majorana branch construction matches the hopping and interaction coefficients of the two-dimensional Hubbard Hamiltonian through the first logarithmic derivative of an anchored seed. The paper identifies an obstruction to descent between orientation quotients and exhibits a finite-size failure of seed commutativity. Constructing a commuting transfer family with that first derivative remains open.",
+    "summary": "An anchored finite-memory seed in the even-Majorana branch representation reproduces the two-dimensional Hubbard Hamiltonian through its first logarithmic derivative. The paper finds an obstruction to descent between orientation quotients and a counterexample to commutativity of this seed.",
     "title": "Tetrahedral branch structures and Hubbard Hamiltonian matching in two dimensions",
     "doi": "10.1016/j.nuclphysb.2026.117759",
     "authors": [
@@ -54,7 +60,15 @@
     "article_number": "117759",
     "openalex": "https://openalex.org/W7251864009",
     "arxiv": null,
-    "open_full_text": "https://www.sciencedirect.com/science/article/pii/S0550321326004621/pdf"
+    "open_full_text": "https://www.sciencedirect.com/science/article/pii/S0550321326004621/pdf",
+    "findings": [
+      "The marginals of the hopping and connected bilayer cocycles recover the kinetic and onsite-interaction coefficients, giving the first logarithmic derivative H_L/t.",
+      "The seed fails to commute at L = 4 and U/t = 4. Constructing a commuting transfer family with the same first derivative remains open."
+    ],
+    "hosted_pdf": "paper-hubbard-tetrahedral-branches.pdf",
+    "abstract": "The two-dimensional Hubbard model describes interacting lattice fermions, but constructing commuting physical transfers with nontrivial higher charges remains an open problem. We construct a signed nontranslation carrier in the even-Majorana branch representation of the standard two-dimensional Hubbard model. We determine hopping and connected bilayer cocycles whose marginals reproduce the kinetic and onsite-interaction coefficients. We prove that an anchored finite-memory seed has the first logarithmic derivative H_L/ t. We identify a descent obstruction for the hopping-weighted carrier between the two fixed orientation quotients at generic values of the spectral parameter. We also prove that the seed fails commutativity at L=4 and U/t=4. Constructing a commuting physical transfer family with this first derivative remains open.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "license_source": "https://repo.scoap3.org/records/114181"
   },
   {
     "slug": "uncertainty-pinn-strong-shocks",
@@ -63,9 +77,10 @@
       "hyperbolic conservation laws",
       "strong shocks",
       "uncertainty weighting",
-      "physics-informed neural networks"
+      "physics-informed neural networks",
+      "UM-PINN"
     ],
-    "summary": "This paper develops an uncertainty-modulated physics-informed neural network for hyperbolic conservation laws with strong shocks. It treats the competing components of training as a multi-task problem and uses uncertainty-based weighting to address gradient imbalance near discontinuities.",
+    "summary": "UM-PINN treats training for hyperbolic conservation laws with strong shocks as a multi-task learning problem. Spatial masking and uncertainty-based weighting balance loss contributions near discontinuities.",
     "title": "Spatio-temporal uncertainty-modulated physics-informed neural networks for solving hyperbolic conservation laws with strong shocks",
     "doi": "10.1016/j.enganabound.2026.106971",
     "authors": [
@@ -87,7 +102,11 @@
     "article_number": "106971",
     "openalex": "https://openalex.org/W7148358758",
     "arxiv": "https://arxiv.org/abs/2604.00029",
-    "open_full_text": null
+    "open_full_text": null,
+    "findings": [
+      "A gradient-based spatial mask and learnable variance weights adjust the balance of the PDE residual and initial-condition losses.",
+      "The linked preprint evaluates shock resolution on the Sod shock tube, the Shu–Osher problem, and a two-dimensional Riemann problem."
+    ]
   },
   {
     "slug": "pics-coupled-pdes",
@@ -96,9 +115,10 @@
       "coupled partial differential equations",
       "partition of unity",
       "information geometry",
-      "structural admissibility"
+      "structural admissibility",
+      "a posteriori certificate"
     ],
-    "summary": "PICS is a neural solver for coupled partial differential equations. Its representation enforces structural admissibility, and the partition-of-unity construction lets the solver devote local capacity to regions that are hard to resolve. The paper develops this approach for coupled fields in multiphysics problems.",
+    "summary": "PICS uses a partition-of-unity representation to solve coupled partial differential equations while enforcing structural admissibility in the representation. An a posteriori certificate helps redirect training toward regions of the coupled fields that are difficult to resolve.",
     "code": "https://github.com/Uderwood-TZ/PICS-A-Partition-of-unity-Information-geometric-Certified-Solver-for-Differential-Equations",
     "title": "PICS: A partition-of-unity information-geometric certified solver for coupled partial differential equations",
     "doi": "10.1016/j.camwa.2026.09.026",
@@ -123,7 +143,11 @@
     "article_number": null,
     "openalex": "https://openalex.org/W7140165752",
     "arxiv": "https://arxiv.org/abs/2603.21271",
-    "open_full_text": null
+    "open_full_text": null,
+    "findings": [
+      "A gated admissible representation and restricted jet prolongation incorporate constraints on the fields and derivatives into the trial space.",
+      "The linked preprint uses three two-dimensional coupled benchmarks to compare cross-field recovery with baseline solvers."
+    ]
   },
   {
     "slug": "open-xy-nonsemisimple-boundary",
@@ -132,9 +156,9 @@
       "open anisotropic XY chain",
       "boundary reflection equation",
       "free-fermion eight-vertex model",
-      "non-semisimple algebra"
+      "non-semisimple boundary algebra"
     ],
-    "summary": "The paper solves a reflection residual in a four-dimensional local coefficient algebra for the symmetric free-fermion eight-vertex model. The scalar quotient of the resulting double-row construction gives the anisotropic open XY Hamiltonian with diagonal boundary fields. The full construction retains the nonscalar boundary channels.",
+    "summary": "The reflection equation for the symmetric free-fermion eight-vertex model fixes a boundary completion in a four-dimensional non-semisimple coefficient algebra. Its scalar quotient gives the anisotropic open XY Hamiltonian with diagonal boundary fields.",
     "title": "Exact open anisotropic XY Hamiltonian from a non-semisimple boundary completion",
     "doi": "10.1016/j.physletb.2026.140920",
     "authors": [
@@ -156,7 +180,15 @@
     "article_number": "140920",
     "openalex": "https://openalex.org/W7208814691",
     "arxiv": null,
-    "open_full_text": "https://www.sciencedirect.com/science/article/pii/S0370269326007707/pdf"
+    "open_full_text": "https://www.sciencedirect.com/science/article/pii/S0370269326007707/pdf",
+    "findings": [
+      "In the trace-fixed sector, two parity-odd tangent channels generate an ordered product whose parity-even completion begins at quadratic order in the spectral parameter.",
+      "The full double-row transfer object retains the non-semisimple boundary channels. Finite-chain audits through N = 12 accompany the analytic construction."
+    ],
+    "hosted_pdf": "paper-open-xy-nonsemisimple-boundary.pdf",
+    "abstract": "We solve the radical-square reflection residual of the symmetric elliptic free-fermion eight-vertex model in a minimal four-dimensional local coefficient algebra. Two parity-odd tangent channels generate an ordered product in the square of the radical, and the reflection equation fixes its parity-even completion within the trace-fixed sector whose radical-square term starts at order u^2. The resulting regular boundary object enters a double-row transfer construction. Its scalar quotient yields the open anisotropic XY Hamiltonian with diagonal boundary fields, while the full transfer object retains the non-semisimple boundary channels. Finite-chain audits through N=12 accompany the analytic construction.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "license_source": "https://repo.scoap3.org/records/110956"
   },
   {
     "slug": "fermionic-eight-vertex-lax-pair",
@@ -165,9 +197,10 @@
       "lattice Lax pair",
       "fermionic eight-vertex model",
       "Bazhanov–Stroganov extension",
-      "Yang–Baxter equation"
+      "Yang–Baxter equation",
+      "anisotropic transverse-field XY chain"
     ],
-    "summary": "The paper constructs a four-sector two-spin extension of a fermionic eight-vertex operator. On a specified nondegenerate chart, projecting the Yang–Baxter residual selects a factorized regular branch connected to the ordinary sector. The branch gives two commuting anisotropic transverse-field XY Hamiltonians and a factorized lattice Lax pair.",
+    "summary": "Projecting the Yang–Baxter residual of a four-sector fermionic eight-vertex extension selects a factorized regular branch on a specified nondegenerate chart. That branch gives two commuting anisotropic transverse-field XY Hamiltonians and their lattice Lax pair.",
     "title": "The factorized lattice Lax pair for a minimal two-spin fermionic Bazhanov–Stroganov extension",
     "doi": "10.1016/j.nuclphysb.2026.117630",
     "authors": [
@@ -185,7 +218,15 @@
     "article_number": "117630",
     "openalex": "https://openalex.org/W7203701533",
     "arxiv": null,
-    "open_full_text": "https://www.sciencedirect.com/science/article/pii/S0550321326003342/pdf"
+    "open_full_text": "https://www.sciencedirect.com/science/article/pii/S0550321326003342/pdf",
+    "findings": [
+      "The Yang–Baxter conditions eliminate the decorated coefficients on the regular branch connected to the ordinary sector of the minimal two-spin extension.",
+      "The resulting factorized branch supplies an explicit lattice Lax pair for the selected solution."
+    ],
+    "hosted_pdf": "paper-fermionic-eight-vertex-lax-pair.pdf",
+    "abstract": "We construct the general four-sector minimal two-spin extension of the fermionic elliptic eight-vertex operator and determine its admissible regular branch through exact residual projection. On an explicit nondegenerate meromorphic projection chart, we show that Yang–Baxter consistency eliminates all decorated coefficients on the branch connected to the ordinary sector and selects the factorized ordinary eight-vertex solution. We then identify the two commuting anisotropic transverse-field XY Hamiltonians and the corresponding factorized lattice Lax pair associated with the selected branch.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "license_source": "https://repo.scoap3.org/records/110484"
   },
   {
     "slug": "lnn-pinn-liquid-residual-blocks",
@@ -194,9 +235,10 @@
       "physics-informed neural networks",
       "liquid residual gating",
       "neural PDE solvers",
-      "physics-only training"
+      "physics-only training",
+      "LNN-PINN"
     ],
-    "summary": "LNN-PINN adds liquid residual gates to the hidden layers of a physics-informed neural network. The comparisons keep the sampling strategy and loss formulation fixed so the effect of the architecture can be studied separately from changes to the physics setup.",
+    "summary": "LNN-PINN adds liquid residual gates to the hidden layers of a physics-informed neural network. The benchmark comparisons keep sampling, loss composition and training settings fixed to isolate the architectural change.",
     "code": "https://github.com/Uderwood-TZ/LNN-PINN-A-Unified-Physics-Only-Training-Framework-with-Liquid-Residual-Blocks",
     "title": "LNN-PINN: A unified physics-only training framework with liquid residual blocks",
     "doi": "10.1016/j.cpc.2026.110237",
@@ -219,7 +261,11 @@
     "article_number": "110237",
     "openalex": "https://openalex.org/W7162207668",
     "arxiv": "https://arxiv.org/abs/2508.08935",
-    "open_full_text": null
+    "open_full_text": null,
+    "findings": [
+      "The gate modifies the hidden-layer mapping while retaining the physics constraints and the optimization pipeline.",
+      "The linked preprint reports lower root mean square error and mean absolute error in four matched benchmark comparisons."
+    ]
   },
   {
     "slug": "xyz-bulk-boundary-residuals",
@@ -228,9 +274,10 @@
       "XYZ spin chain",
       "elliptic eight-vertex model",
       "boundary impurity",
-      "Yang–Baxter residual"
+      "Yang–Baxter residual",
+      "regular derivative"
     ],
-    "summary": "The bulk residual closes on Baxter’s elliptic eight-vertex branch within the specified chart and orientation component. A separate boundary reduction identifies an impurity candidate and yields an algebra-valued regular-derivative operator. The reduction does not establish a complete reflection-equation certificate for that candidate.",
+    "summary": "The bulk residual closes on Baxter’s elliptic eight-vertex branch within the specified chart and orientation component. A separate boundary reduction yields an algebra-valued regular derivative with an impurity candidate.",
     "title": "Bulk residual closure and boundary residual reduction for elliptic XYZ-type regular-derivative chains",
     "doi": "10.1016/j.nuclphysb.2026.117586",
     "authors": [
@@ -252,7 +299,15 @@
     "article_number": "117586",
     "openalex": "https://openalex.org/W7167889120",
     "arxiv": null,
-    "open_full_text": "https://www.sciencedirect.com/science/article/pii/S0550321326002907/pdf"
+    "open_full_text": "https://www.sciencedirect.com/science/article/pii/S0550321326002907/pdf",
+    "findings": [
+      "The bulk closure concerns the selected equal-orientation component of a nonsingular finite-coefficient chart.",
+      "At the boundary, residual reduction isolates an antisymmetric impurity coupling outside the displayed factorized dressing span. A full reflection-equation certificate for the candidate remains open."
+    ],
+    "hosted_pdf": "paper-xyz-bulk-boundary-residuals.pdf",
+    "abstract": "We introduce a two-level residual construction for elliptic XYZ-type regular-derivative chains. The first level places a full two-spin Pauli W-envelope into the ordinary Yang–Baxter residual and closes the bulk sector, inside a nonsingular finite-coefficient leakage chart and a selected equal-orientation component, onto Baxter’s elliptic eight-vertex branch. The second level places a full operator-valued boundary V-envelope into the reflection residual and records a boundary residual-reduction ledger which isolates an explicit boundary-extension candidate carrying an antisymmetric impurity-algebra coupling outside the displayed factorized dressing span. We then insert the closed bulk object and the ledger-retained boundary object into a double-row trace functional and compute its normalized regular derivative, obtaining an algebra-valued XYZ-type regular-derivative operator with a boundary-extension impurity. In physical terms, this object gives a residual-level route from elliptic eight-vertex bulk weights to an open XYZ spin-1/2 chain with an algebra-valued boundary impurity. The construction does not claim a complete reflection-equation certificate for the displayed boundary object; rather, it separates the proven bulk closure, the boundary residual-reduction diagnostic, and the resulting regular-derivative algebraic operator.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "license_source": "https://repo.scoap3.org/records/109071"
   },
   {
     "slug": "sodium-ion-battery-surrogate",
@@ -261,9 +316,10 @@
       "sodium-ion battery",
       "single-particle model",
       "residual-channel attention",
-      "surrogate modeling"
+      "surrogate modeling",
+      "RCA-PINN"
     ],
-    "summary": "The study uses a physics-informed neural network with residual-channel attention as a surrogate for the single-particle model of a sodium-ion battery. Its scope is electrochemical surrogate modeling at the single-particle model level.",
+    "summary": "Residual-channel attention is used in a physics-informed surrogate for a simplified sodium-ion battery single-particle model under controlled constant-current conditions. The paper evaluates the surrogate with synthetic reference data from a finite-volume solver.",
     "title": "Residual-channel attention physics-informed neural network for surrogate modeling of a sodium-ion battery single-particle model",
     "doi": "10.1016/j.jpowsour.2026.240366",
     "authors": [
@@ -295,7 +351,11 @@
     "article_number": "240366",
     "openalex": "https://openalex.org/W7161061450",
     "arxiv": null,
-    "open_full_text": null
+    "open_full_text": null,
+    "findings": [
+      "RCA-PINN combines residual learning and channel attention in the surrogate architecture.",
+      "Training, validation and held-out test sets are separate. The reported comparison concerns the single-particle model under the evaluated conditions."
+    ]
   },
   {
     "slug": "open-xxz-boundary-closure",
@@ -304,9 +364,10 @@
       "open XXZ chain",
       "boundary residual closure",
       "non-diagonal boundary fields",
-      "six-vertex model"
+      "six-vertex model",
+      "double-row transfer construction"
     ],
-    "summary": "The reflection residual defines a boundary extension algebra for the trigonometric XXZ R-matrix. Its regular Hermitian scalar sector gives a non-diagonal boundary representative. The regular derivative of a detuned double-row construction then yields an open XXZ Hamiltonian with a transverse left boundary field, reducing to the diagonal chain at zero amplitude.",
+    "summary": "Reflection-residual closure produces a non-diagonal boundary representative for the trigonometric XXZ R-matrix. The regular logarithmic derivative of the resulting mixed double-row construction gives a Hermitian open XXZ Hamiltonian with a transverse left-boundary field.",
     "title": "Algebraic construction of finite-parameter open XXZ Hamiltonians via boundary residual closure",
     "doi": "10.1016/j.nuclphysb.2026.117505",
     "authors": [
@@ -326,7 +387,15 @@
     "article_number": "117505",
     "openalex": "https://openalex.org/W7161180013",
     "arxiv": null,
-    "open_full_text": "https://www.sciencedirect.com/science/article/pii/S0550321326002129/pdf"
+    "open_full_text": "https://www.sciencedirect.com/science/article/pii/S0550321326002129/pdf",
+    "findings": [
+      "The scalar Hermitian reduction determines the amplitude and phase of the non-diagonal boundary term.",
+      "Zero transverse amplitude recovers the diagonal open XXZ chain."
+    ],
+    "hosted_pdf": "paper-open-xxz-boundary-closure.pdf",
+    "abstract": "We formulate a boundary-residual-closure mechanism to systematically construct finite-parameter open XXZ Hamiltonians featuring non-diagonal boundary data. By retaining the standard trigonometric XXZ R-matrix, we promote the auxiliary boundary entries to operator-valued generators and establish the sixteen reflection-residual components as the defining relations of a boundary extension algebra. Reducing this algebraic system to its regular Hermitian scalar sector endogenously generates a non-diagonal six-vertex boundary representative, ensuring that the required amplitude and phase emerge prior to the formulation of the double-row transfer object. Subsequently, we embed this residual-generated representative into a mixed detuned double-row seed. By extracting the regularity-point logarithmic derivative of this composite structure, we derive an explicit Hermitian open XXZ Hamiltonian with a transverse left boundary field. Ultimately, this exact mathematical framework ensures the resulting system strictly recovers the standard diagonal open XXZ chain as its zero-amplitude anchor.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "license_source": "https://repo.scoap3.org/records/107227"
   },
   {
     "slug": "fluorescence-apple-boiling",
@@ -335,9 +404,10 @@
       "excitation–emission matrix fluorescence",
       "riboflavin",
       "salicylic acid",
-      "food process monitoring"
+      "food process monitoring",
+      "partial least squares"
     ],
-    "summary": "The study tracks salicylic acid and vitamin B2 during apple boiling using excitation–emission fluorescence spectra. It combines fitted fluorescence peak descriptors with machine learning to distinguish boiling stages and estimate the two compounds’ concentrations.",
+    "summary": "Excitation–emission fluorescence spectra are used to estimate salicylic acid and vitamin B2 during apple boiling. The study combines resolved peak descriptors with machine learning to classify boiling stages and estimate concentrations.",
     "title": "Dynamic monitoring of salicylic acid and vitamin B2 during the apple boiling process based on fluorescence spectroscopy and machine learning",
     "doi": "10.1016/j.fochx.2026.103818",
     "authors": [
@@ -375,7 +445,11 @@
     "article_number": "103818",
     "openalex": "https://openalex.org/W7150803983",
     "arxiv": null,
-    "open_full_text": "https://doi.org/10.1016/j.fochx.2026.103818"
+    "open_full_text": "https://doi.org/10.1016/j.fochx.2026.103818",
+    "findings": [
+      "Peak fitting and feature selection separate overlapping fluorescence bands for the concentration models.",
+      "Partial least squares gave the best concentration predictions among the evaluated models for both compounds. Their estimated concentrations peaked at different stages of boiling."
+    ]
   },
   {
     "slug": "lstm-pinn-electrohydrodynamic-flow",
@@ -384,9 +458,10 @@
       "steady electrohydrodynamics",
       "long short-term memory",
       "charged-fluid flow",
-      "physics-informed neural networks"
+      "physics-informed neural networks",
+      "LSTM-PINN"
     ],
-    "summary": "This paper combines long short-term memory with physics-informed learning for steady two-dimensional electrohydrodynamic flow. The recurrent component is used to represent spatial correlations in a charged fluid subject to an external electric field.",
+    "summary": "An LSTM-based physics-informed network represents spatial correlations in steady two-dimensional electrohydrodynamic flow. The test problem models a charged fluid in an external electric field.",
     "title": "LSTM-PINN: An hybrid method for prediction of steady-state electrohydrodynamic flow",
     "doi": "10.1016/j.jcp.2025.114586",
     "authors": [
@@ -408,7 +483,11 @@
     "article_number": "114586",
     "openalex": "https://openalex.org/W7114927338",
     "arxiv": "https://arxiv.org/abs/2512.21614",
-    "open_full_text": null
+    "open_full_text": null,
+    "findings": [
+      "The recurrent architecture is used to represent spatial dependencies in the steady velocity field.",
+      "The linked preprint reports better convergence, stability and prediction accuracy in its comparison with a multilayer-perceptron PINN."
+    ]
   },
   {
     "slug": "gas-liquid-interface-modeling",
@@ -416,9 +495,10 @@
     "terms": [
       "gas–liquid interface",
       "compressible multiphase flow",
-      "physics-informed neural networks"
+      "physics-informed neural networks",
+      "interface reconstruction"
     ],
-    "summary": "This paper studies a physics-informed approach to tracking moving gas–liquid interfaces in a compressible-flow benchmark. The study focuses on reconstructing interface motion under conditions with sparse numerical reference data.",
+    "summary": "The paper studies reconstruction of moving gas–liquid interfaces in a compressible-flow benchmark with sparse numerical reference data. Its physics-informed model treats the interface as a distinct prediction target.",
     "title": "Modeling dynamic gas–liquid interfaces in underwater explosions using interval-constrained physics-informed neural networks",
     "doi": "10.1063/5.0294253",
     "authors": [
@@ -444,6 +524,10 @@
     "article_number": "116126",
     "openalex": "https://openalex.org/W4416201081",
     "arxiv": "https://arxiv.org/abs/2508.07633",
-    "open_full_text": null
+    "open_full_text": null,
+    "findings": [
+      "The study evaluates the ability to recover interface motion separately from the surrounding flow fields.",
+      "The reported reconstruction results apply to the simulated benchmark described in the publication."
+    ]
   }
 ]

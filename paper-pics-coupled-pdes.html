@@ -3,26 +3,76 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PICS: A partition-of-unity information-geometric certified solver for coupled partial differential equations | Ze Tao</title>
-<meta name="description" content="PICS is a neural solver for coupled partial differential equations. Its representation enforces structural admissibility, and the partition-of-unity construction lets the solver devote local capacity to regions that are hard to resolve. The paper develops this approach for coupled fields in multiphysics problems.">
-<meta property="og:type" content="article">
-<meta property="og:title" content="PICS: A partition-of-unity information-geometric certified solver for coupled partial differential equations | Ze Tao">
-<meta property="og:url" content="https://uderwood-tz.github.io/paper-pics-coupled-pdes.html">
-<meta property="og:description" content="PICS is a neural solver for coupled partial differential equations. Its representation enforces structural admissibility, and the partition-of-unity construction lets the solver devote local capacity to regions that are hard to resolve. The paper develops this approach for coupled fields in multiphysics problems.">
+<title>PICS: A partition-of-unity information-geometric certified solver for coupled partial differential equations (Computers &amp; Mathematics with Applications 2026)</title>
+<meta name="description" content="PICS uses a partition-of-unity representation to solve coupled partial differential equations while enforcing structural admissibility in the representation. An a posteriori certificate helps redirect training toward regions of the coupled fields that are difficult to resolve.">
 <meta name="citation_title" content="PICS: A partition-of-unity information-geometric certified solver for coupled partial differential equations">
-<meta name="citation_publication_date" content="2026/11">
-<meta name="citation_journal_title" content="Computers &amp; Mathematics with Applications">
-<meta name="citation_doi" content="10.1016/j.camwa.2026.09.026">
-<meta name="citation_volume" content="222">
-<meta name="citation_firstpage" content="201">
-<meta name="citation_lastpage" content="222">
 <meta name="citation_author" content="Ze Tao">
 <meta name="citation_author" content="Hongfu Zhou">
 <meta name="citation_author" content="Hanbing Liang">
 <meta name="citation_author" content="Fujun Liu">
+<meta name="citation_publication_date" content="2026/11">
+<meta name="citation_arxiv_id" content="2603.21271">
+<meta property="og:type" content="article">
+<meta property="og:title" content="PICS: A partition-of-unity information-geometric certified solver for coupled partial differential equations">
+<meta property="og:description" content="PICS uses a partition-of-unity representation to solve coupled partial differential equations while enforcing structural admissibility in the representation. An a posteriori certificate helps redirect training toward regions of the coupled fields that are difficult to resolve.">
+
 <link rel="canonical" href="https://uderwood-tz.github.io/paper-pics-coupled-pdes.html">
+<meta name="twitter:card" content="summary">
+<meta name="citation_journal_title" content="Computers &amp; Mathematics with Applications">
+<meta name="citation_doi" content="10.1016/j.camwa.2026.09.026">
+<meta name="citation_volume" content="222">
+<meta property="og:url" content="https://uderwood-tz.github.io/paper-pics-coupled-pdes.html">
+<meta name="citation_firstpage" content="201">
+<meta name="citation_lastpage" content="222">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "PICS: A partition-of-unity information-geometric certified solver for coupled partial differential equations",
+  "name": "PICS: A partition-of-unity information-geometric certified solver for coupled partial differential equations",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Ze Tao",
+      "url": "https://orcid.org/0009-0004-0202-3641",
+      "@id": "https://uderwood-tz.github.io/#ze-tao",
+      "sameAs": "https://orcid.org/0009-0004-0202-3641"
+    },
+    {
+      "@type": "Person",
+      "name": "Hongfu Zhou"
+    },
+    {
+      "@type": "Person",
+      "name": "Hanbing Liang"
+    },
+    {
+      "@type": "Person",
+      "name": "Fujun Liu"
+    }
+  ],
+  "datePublished": "2026-11",
+  "keywords": "coupled partial differential equations, partition of unity, information geometry, structural admissibility, a posteriori certificate",
+  "sameAs": [
+    "https://arxiv.org/abs/2603.21271",
+    "https://doi.org/10.1016/j.camwa.2026.09.026"
+  ],
+  "url": "https://uderwood-tz.github.io/paper-pics-coupled-pdes.html",
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "Computers & Mathematics with Applications"
+  },
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.1016/j.camwa.2026.09.026"
+  },
+  "description": "PICS uses a partition-of-unity representation to solve coupled partial differential equations while enforcing structural admissibility in the representation. An a posteriori certificate helps redirect training toward regions of the coupled fields that are difficult to resolve.",
+  "inLanguage": "en"
+}
+</script>
 <link rel="stylesheet" href="./style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "PICS: A partition-of-unity information-geometric certified solver for coupled partial differential equations", "author": [{"@type": "Person", "name": "Ze Tao", "@id": "https://uderwood-tz.github.io/#ze-tao", "sameAs": "https://orcid.org/0009-0004-0202-3641"}, {"@type": "Person", "name": "Hongfu Zhou"}, {"@type": "Person", "name": "Hanbing Liang"}, {"@type": "Person", "name": "Fujun Liu"}], "url": "https://uderwood-tz.github.io/paper-pics-coupled-pdes.html", "sameAs": ["https://doi.org/10.1016/j.camwa.2026.09.026", "https://arxiv.org/abs/2603.21271"], "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1016/j.camwa.2026.09.026"}, "datePublished": "2026-11", "inLanguage": "en", "description": "PICS is a neural solver for coupled partial differential equations. Its representation enforces structural admissibility, and the partition-of-unity construction lets the solver devote local capacity to regions that are hard to resolve. The paper develops this approach for coupled fields in multiphysics problems.", "keywords": ["coupled partial differential equations", "partition of unity", "information geometry", "structural admissibility"], "isPartOf": {"@type": "Periodical", "name": "Computers & Mathematics with Applications"}}</script>
+
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -44,10 +94,12 @@
     <p><cite>Computers &amp; Mathematics with Applications</cite> 222, 201–222 (2026)</p>
   </div>
   <div class="inline-links"><a href="https://doi.org/10.1016/j.camwa.2026.09.026">Publisher (DOI)</a><a href="https://arxiv.org/abs/2603.21271">arXiv preprint</a><a href="https://github.com/Uderwood-TZ/PICS-A-Partition-of-unity-Information-geometric-Certified-Solver-for-Differential-Equations">Code</a></div>
-  <section aria-labelledby="summary"><h2 id="summary">Research summary</h2>
-    <p>PICS is a neural solver for coupled partial differential equations. Its representation enforces structural admissibility, and the partition-of-unity construction lets the solver devote local capacity to regions that are hard to resolve. The paper develops this approach for coupled fields in multiphysics problems.</p>
-    <ul class="topics" aria-label="Topics"><li>coupled partial differential equations</li><li>partition of unity</li><li>information geometry</li><li>structural admissibility</li></ul>
+  <section aria-labelledby="summary"><h2 id="summary">TL;DR</h2>
+    <p>PICS uses a partition-of-unity representation to solve coupled partial differential equations while enforcing structural admissibility in the representation. An a posteriori certificate helps redirect training toward regions of the coupled fields that are difficult to resolve.</p>
+    <ul class="topics" aria-label="Topics"><li>coupled partial differential equations</li><li>partition of unity</li><li>information geometry</li><li>structural admissibility</li><li>a posteriori certificate</li></ul>
   </section>
+  <section aria-labelledby="findings"><h2 id="findings">Key findings</h2><ul><li>A gated admissible representation and restricted jet prolongation incorporate constraints on the fields and derivatives into the trial space.</li><li>The linked preprint uses three two-dimensional coupled benchmarks to compare cross-field recovery with baseline solvers.</li></ul></section>
+  
   <section aria-labelledby="citation"><h2 id="citation">BibTeX</h2>
     <pre><code>@article{tao2026-pics-coupled-pdes,
   author = {Tao, Ze and Zhou, Hongfu and Liang, Hanbing and Liu, Fujun},
